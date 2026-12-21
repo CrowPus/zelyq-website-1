@@ -7,6 +7,7 @@ import { featureList } from "@/content/features";
 import type { Locale } from "@/i18n/config";
 import { lhref } from "@/i18n/link";
 import { getT } from "@/i18n/translate";
+import { cancelHref, withdrawHref } from "@/lib/legal";
 
 type FooterLink = { label: string; href: string };
 
@@ -42,11 +43,21 @@ export function SiteFooter({ lang }: { lang: Locale }) {
         { label: t("License"), href: lhref(lang, "/community#license") },
       ],
     },
+    {
+      title: t("Legal"),
+      links: [
+        { label: t("Legal notice"), href: lhref(lang, "/legal/imprint") },
+        { label: t("Privacy"), href: lhref(lang, "/legal/privacy") },
+        { label: t("Terms"), href: lhref(lang, "/legal/terms") },
+        { label: t("Cookies"), href: lhref(lang, "/legal/cookies") },
+        { label: t("All legal texts"), href: lhref(lang, "/legal") },
+      ],
+    },
   ];
 
   return (
     <footer className="border-t">
-      <div className="grid md:grid-cols-[1.3fr_repeat(3,1fr)] md:divide-x">
+      <div className="grid md:grid-cols-2 md:divide-x lg:grid-cols-[1.3fr_repeat(4,1fr)]">
         <div className="px-5 py-10 sm:px-10 lg:pl-14">
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -62,7 +73,7 @@ export function SiteFooter({ lang }: { lang: Locale }) {
           </a>
         </div>
         {columns.map((c) => (
-          <div key={c.title} className="border-t px-5 py-10 sm:px-10 md:border-t-0 md:px-8">
+          <div key={c.title} className="border-t px-5 py-10 sm:px-10 md:px-8 lg:border-t-0">
             <h3 className="label-mono text-muted-foreground">{c.title}</h3>
             <ul className="mt-5 space-y-2.5 text-sm">
               {c.links.map((l) =>
@@ -84,9 +95,17 @@ export function SiteFooter({ lang }: { lang: Locale }) {
           </div>
         ))}
       </div>
-      <div className="flex flex-col gap-2 border-t px-5 py-5 font-mono text-xs text-muted-foreground sm:flex-row sm:justify-between sm:px-10 lg:px-14">
+      <div className="flex flex-col gap-2 border-t px-5 py-5 font-mono text-xs text-muted-foreground lg:flex-row lg:justify-between sm:px-10 lg:px-14">
         <p>© {new Date().getFullYear()} Zelyq · AGPL-3.0</p>
         <p>{t("“Zelyq” is a trademark of Dee Empire.")}</p>
+        <p className="flex flex-wrap gap-x-5 gap-y-1">
+          <a href={cancelHref(lang)} className="transition-colors hover:text-foreground">
+            {t("Cancel contracts here")}
+          </a>
+          <a href={withdrawHref(lang)} className="transition-colors hover:text-foreground">
+            {t("Withdraw from contract here")}
+          </a>
+        </p>
       </div>
     </footer>
   );

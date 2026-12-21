@@ -41,6 +41,15 @@ Accounts and the site follows. If Accounts can't be reached, the page says so an
 The raw data is also served as the old site did, for the deploy checks and anyone who wants it:
 `/plans-source`, `/faq-source` and `/legal-source/<text>` (e.g. `imprint`), each `?lang=de` etc.
 
+## Legal texts
+
+Written in the Zelyq admin and published by Zelyq Accounts (`accounts.zelyq.dev/legal/<text>`, in
+English and German); this site only shows them, as the old one did (`src/lib/legal.ts`). Pages:
+`/<lang>/legal` and `/<lang>/legal/<text>` — German pages show the German text, every other language
+the English one, with a note. Changes in the admin appear within an hour. The build stops if a text
+can't be read, so a legal page is never published empty. `/impressum`, `/datenschutz`, `/agb`,
+`/imprint`, `/privacy` and `/terms` lead to them.
+
 ## Languages
 
 The marketing pages (home, features, integrations, pricing, changelog, roadmap, community) exist in
