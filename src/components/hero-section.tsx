@@ -5,6 +5,7 @@ import { GithubIcon } from "@/components/github-icon";
 import { LogoMark } from "@/components/logo";
 import { ProductShowcase } from "@/components/product-showcase";
 import { StartComposer } from "@/components/start-composer";
+import { startUrl } from "@/lib/start";
 import { siteConfig } from "@/config/site";
 import { releases } from "@/content/community";
 import { stacks, startExamples, type StackId } from "@/content/stacks";
@@ -50,13 +51,10 @@ export function HeroSection({ lang }: { lang: Locale }) {
 
         <div className="mt-9 flex w-full justify-center">
           <StartComposer
-            lang={lang}
+            href={startUrl(lang)}
             copy={{
-              label: t("Describe what you want to build"),
-              stack: t("Stack"),
-              send: t("Start building"),
+              label: t("Start building"),
               steps: [t("Create an account"), t("Connect a model"), t("The agent builds it")],
-              carry: t("Your idea and stack wait for you."),
               lines: Object.fromEntries(stacks.map((s) => [s.id, t(s.line)])) as Record<StackId, string>,
               examples: startExamples.map((e) => t(e)),
             }}

@@ -52,10 +52,10 @@ can't be read, so a legal page is never published empty. `/impressum`, `/datensc
 
 ## The hero's composer
 
-Visitors describe an app and pick its stack (the app's own stacks: `src/content/stacks.ts`), then
-send. That takes them to sign-up on Zelyq Accounts, which returns them (`return_to`) to
-`https://app.zelyq.dev/?prompt=…&stack=…`, where the app's "What will you build today?" box fills in
-the idea and stack (`src/lib/start.ts`). Without JavaScript the form goes through `/api/start`.
+Drawn like the app's "What will you build today?" box (typing developer ideas, Zelyq's stacks from
+`src/content/stacks.ts`), but it is one link: clicking into it to write goes to sign-up on Zelyq
+Accounts, which then sends the new account into the app (`src/lib/start.ts`). Nothing typed on the
+website is carried over, so the app needs no change for it.
 
 ## Privacy and cookies
 
