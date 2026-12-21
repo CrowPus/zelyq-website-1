@@ -29,7 +29,7 @@ const pages = new Map(files.map((f) => [urlOf(f), f]));
 // Files made by route handlers at build time: sitemap.xml, robots.txt, icons, social pictures.
 const generated = new Set(fs.globSync("**/*.body", { cwd: app }).map((f) => "/" + f.replace(/\.body$/, "")));
 // Answered by the server while it runs, not by a built file.
-const served = /^\/(api\/health|_next\/image)$/;
+const served = /^\/(api\/health|healthz|_next\/image)$/;
 
 const exists = (raw) => {
   const url = decodeURIComponent(raw).replace(/(.)\/$/, "$1");

@@ -7,6 +7,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Links and router.push are checked against the routes that exist (src/app), at build time.
   typedRoutes: true,
+  // The image (Dockerfile) runs the self-contained server Next builds into .next/standalone.
+  output: "standalone",
   poweredByHeader: false,
   // The preview shows the app as people will see it, without Next's dev badge in a corner.
   devIndicators: false,

@@ -19,6 +19,11 @@ After adding or upgrading a package, update that lockfile too, or the pipeline s
 npx pnpm@9.15.0 install   # rewrites pnpm-lock.yaml
 ```
 
+The pipeline then runs `node scripts/check-dist.mjs` after the build (every page has a title, a
+description, a canonical address on zelyq.dev and one main heading; every language has the same
+pages; no inside link is broken), and builds the `Dockerfile` into the image: Next's standalone
+server on port 80, with `/healthz` for the servers' health checks.
+
 - `src/app` — the routes: each `page.tsx` is a page, `route.ts` an API endpoint.
 - `src/components/ui` — the design system's components; `src/app/globals.css` — its tokens.
 - `src/config/site.ts` — the app's name, description and address, used for SEO and sharing.
