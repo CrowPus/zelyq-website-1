@@ -50,6 +50,13 @@ the English one, with a note. Changes in the admin appear within an hour. The bu
 can't be read, so a legal page is never published empty. `/impressum`, `/datenschutz`, `/agb`,
 `/imprint`, `/privacy` and `/terms` lead to them.
 
+## The hero's composer
+
+Visitors describe an app and pick its stack (the app's own stacks: `src/content/stacks.ts`), then
+send. That takes them to sign-up on Zelyq Accounts, which returns them (`return_to`) to
+`https://app.zelyq.dev/?prompt=…&stack=…`, where the app's "What will you build today?" box fills in
+the idea and stack (`src/lib/start.ts`). Without JavaScript the form goes through `/api/start`.
+
 ## Privacy and cookies
 
 As on the old site (`src/lib/consent.ts`, `src/components/privacy.tsx`). Which ad-measuring tools run

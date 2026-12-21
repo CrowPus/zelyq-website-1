@@ -1,4 +1,10 @@
 import {
+  siExpo,
+  siFastapi,
+  siNestjs,
+  siNextdotjs,
+  siReact,
+  siVite,
   siBitbucket,
   siClaude,
   siCloudflare,
@@ -57,6 +63,13 @@ export const brandIcons: Record<string, BrandIcon> = {
   openrouter: siOpenrouter,
   ollama: siOllama,
   vllm: siVllm,
+  // The stacks an app can start from (the hero's composer).
+  react: siReact,
+  vite: siVite,
+  nextjs: siNextdotjs,
+  expo: siExpo,
+  fastapi: siFastapi,
+  nestjs: siNestjs,
 };
 
 /** Relative luminance (0 black … 1 white) of a 6-digit hex colour, without "#". */

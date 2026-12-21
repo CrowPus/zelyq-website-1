@@ -7,6 +7,7 @@ import { afterInstall, navLinks, pillars } from "@/content/home";
 import { agentClients, integrationCategories, integrationSafety, integrations } from "@/content/integrations";
 import { screenshots } from "@/content/screenshots";
 import { legalDocs } from "@/lib/legal";
+import { stacks, startExamples } from "@/content/stacks";
 
 /**
  * Every English string the translated pages show — the list each catalogue in src/locales
@@ -38,6 +39,8 @@ export function collectContentStrings(): string[] {
   for (const l of navLinks) out.push(l.label);
   for (const s of Object.values(screenshots)) out.push(s.alt);
   for (const d of legalDocs) out.push(d.name, d.line);
+  for (const s of stacks) out.push(s.line);
+  out.push(...startExamples);
   return out;
 }
 

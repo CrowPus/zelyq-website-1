@@ -4,9 +4,10 @@ import { CharacterField } from "@/components/character-field";
 import { GithubIcon } from "@/components/github-icon";
 import { LogoMark } from "@/components/logo";
 import { ProductShowcase } from "@/components/product-showcase";
-import { Button } from "@/components/ui/button";
+import { StartComposer } from "@/components/start-composer";
 import { siteConfig } from "@/config/site";
 import { releases } from "@/content/community";
+import { stacks, startExamples, type StackId } from "@/content/stacks";
 import type { Locale } from "@/i18n/config";
 import { lhref } from "@/i18n/link";
 import { getT } from "@/i18n/translate";
@@ -47,22 +48,23 @@ export function HeroSection({ lang }: { lang: Locale }) {
           {t("The open-source developer platform. An AI agent builds your app in real files, then Zelyq ships it to your own machines.")}
         </p>
 
-        <div className="mt-9 flex flex-wrap justify-center gap-3">
-          <Button asChild size="lg">
-            <a href={siteConfig.links.signUp}>
-              {t("Start building")}
-              <ArrowRightIcon />
-            </a>
-          </Button>
-          <Button asChild size="lg" variant="outline">
-            <Link href="/docs/installation">
-              <ArrowDownIcon />
-              {t("Self-host it")}
-            </Link>
-          </Button>
+        <div className="mt-9 flex w-full justify-center">
+          <StartComposer
+            lang={lang}
+            copy={{
+              label: t("Describe what you want to build"),
+              stack: t("Stack"),
+              send: t("Start building"),
+              hint: t("Sending creates your free account. Your idea and stack come with you."),
+              lines: Object.fromEntries(stacks.map((s) => [s.id, t(s.line)])) as Record<StackId, string>,
+              examples: startExamples.map((e) => t(e)),
+            }}
+          />
         </div>
-        <p className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm text-muted-foreground">
-          <span>{t("Free to start, no card needed")}</span>
+        <p className="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-muted-foreground">
+          <Link href="/docs/installation" className="inline-flex items-center gap-1.5 underline decoration-border underline-offset-4 hover:text-foreground">
+            <ArrowDownIcon className="size-3.5" /> {t("Self-host it")}
+          </Link>
           <span>{t("Open source, AGPL-3.0")}</span>
           <a
             href={siteConfig.links.github}
