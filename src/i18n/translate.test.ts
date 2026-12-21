@@ -19,7 +19,7 @@ describe("translation", () => {
   it("finds the strings to translate", () => {
     expect(strings.length).toBeGreaterThan(200);
     expect(strings).toContain("Start building");
-    expect(strings).toContain("Six parts. One place.");
+    expect(strings).toContain("YAML pipelines in **throwaway containers or on your own machines**.");
   });
 
   for (const [lang, catalog] of Object.entries(catalogs)) {
@@ -31,6 +31,12 @@ describe("translation", () => {
 
       it("keeps every {placeholder}", () => {
         const broken = strings.filter((s) => catalog[s] && placeholders(s).join() !== placeholders(catalog[s]!).join());
+        expect(broken).toEqual([]);
+      });
+
+      it("keeps the **highlighted phrase** marks", () => {
+        const marks = (s: string) => s.split("**").length - 1;
+        const broken = strings.filter((s) => catalog[s] && marks(s) !== marks(catalog[s]!));
         expect(broken).toEqual([]);
       });
     });

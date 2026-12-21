@@ -1,5 +1,6 @@
 import { ArrowDownIcon, ArrowRightIcon } from "lucide-react";
 import Link from "next/link";
+import { CharacterField } from "@/components/character-field";
 import { GithubIcon } from "@/components/github-icon";
 import { LogoMark } from "@/components/logo";
 import { ProductShowcase } from "@/components/product-showcase";
@@ -15,17 +16,19 @@ export function HeroSection({ lang }: { lang: Locale }) {
   const latest = releases[0];
   return (
     <section className="relative overflow-hidden px-5 pt-16 pb-10 sm:px-10 sm:pt-24 lg:px-14">
-      {/* A soft blue light from above — the only decoration on the page. */}
+      {/* A soft blue light from above, and the signal: rings of characters leaving the logo. */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 -top-24 h-[420px] bg-[radial-gradient(60%_60%_at_50%_0%,color-mix(in_oklch,var(--primary)_22%,transparent),transparent)]"
+        className="pointer-events-none absolute inset-x-0 -top-24 h-[420px] bg-[radial-gradient(60%_60%_at_50%_0%,color-mix(in_oklch,var(--primary)_16%,transparent),transparent)]"
       />
+      <CharacterField height={430} originY={196} className="absolute inset-x-0 top-0 hidden sm:block" />
+      <CharacterField height={330} originY={164} className="absolute inset-x-0 top-0 sm:hidden" />
 
       <div className="relative flex flex-col items-center text-center">
         {latest ? (
           <Link
             href={lhref(lang, `/changelog#v${latest.version}`)}
-            className="mb-10 inline-flex max-w-full items-center gap-2 rounded-full border bg-background/60 py-1 pr-3 pl-1 font-mono text-xs text-muted-foreground backdrop-blur transition-colors hover:text-foreground"
+            className="relative mb-10 inline-flex max-w-full items-center gap-2 rounded-full border bg-background py-1 pr-3 pl-1 font-mono text-xs text-muted-foreground transition-colors hover:text-foreground"
           >
             <span className="shrink-0 rounded-full bg-primary px-2 py-0.5 text-primary-foreground">v{latest.version}</span>
             <span className="truncate">{t("Image and Video Studio are here")}</span>

@@ -5,7 +5,7 @@ import { IntegrationsSection } from "@/components/integrations-section";
 import { LatestReleaseSection } from "@/components/latest-release-section";
 import { ModelsSection } from "@/components/models-section";
 import { OpenSourceSection } from "@/components/open-source-section";
-import { PlatformSection } from "@/components/platform-section";
+import { PlatformBento } from "@/components/platform-bento";
 import { WhatIsSection } from "@/components/what-is-section";
 import { siteConfig } from "@/config/site";
 import { alternates, pageLocale } from "@/i18n/server";
@@ -25,7 +25,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     <>
       <HeroSection lang={lang} />
       <WhatIsSection lang={lang} />
-      <PlatformSection lang={lang} />
+      <PlatformBento lang={lang} />
       <GetStartedSection lang={lang} />
       <IntegrationsSection lang={lang} />
       <ModelsSection lang={lang} />
