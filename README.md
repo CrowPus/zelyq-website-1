@@ -67,6 +67,22 @@ nothing loads before a yes, and "Privacy settings" in the footer changes or with
 Stored on the visitor's device: `zelyq.consent` (the choice), `zelyq.privacy-note` (note closed),
 `zelyq.theme` (light/dark) — keep the Cookie policy in the admin in step with this list.
 
+## Documentation
+
+The docs (`/docs`, English only) are Markdown files in `src/content/docs/`, one per page. To add a page,
+write `src/content/docs/<name>.md` and give it a place in `src/content/docs-nav.ts`.
+
+- The first lines hold `title` and `description`. Headings start at `##`.
+- A code block names its language, and its file with `title=".env"` after it.
+- Callouts are GitHub's: `> [!NOTE]`, `[!TIP]`, `[!WARNING]`, `[!CAUTION]`.
+- `:::steps` (each step starts with `### `), `:::tabs` (each tab starts with `@tab Name`) and `:::cards`
+  (a list of `- [Title](/docs/page) — what it is`) end with `:::`.
+- Link to other pages as `/docs/<name>#<heading>`. `npm test` fails on a link or heading that does not exist.
+
+Each page is also plain Markdown at `/docs/md/<name>.md`, listed in `/llms.txt` for AI tools. The search index
+(`/docs/search.json`) is made with the build. The facts come from Zelyq's own repository (`docs/`, `.env.example`
+and the code): when Zelyq changes, change the page here too.
+
 ## Languages
 
 The marketing pages (home, features, integrations, pricing, changelog, roadmap, community) exist in

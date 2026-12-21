@@ -1,41 +1,48 @@
-import { ArrowLeftIcon, ArrowRightIcon, PencilIcon } from "lucide-react";
+import { ArrowLeftIcon, ArrowRightIcon } from "lucide-react";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
-import { docHref, docNeighbours } from "@/content/docs-nav";
+import { docHref, docNeighbours, docPlace } from "@/content/docs-nav";
 
-/** Previous/next links at the foot of a docs page. */
-export function DocPager({ slug }: { slug: string }) {
+/** Previous and next page, and where to say that something is wrong. */
+export function DocPager({ slug, title }: { slug: string; title: string }) {
   const { prev, next } = docNeighbours(slug);
+  const cell = "group flex flex-col bg-card p-5 transition-colors hover:bg-muted";
+  const issue = `${siteConfig.links.issues}/new?title=${encodeURIComponent(`Docs: ${title}`)}&body=${encodeURIComponent(`Page: ${siteConfig.url}/docs/${slug}\n\n`)}`;
   return (
-    <footer className="mt-16 border-t pt-8">
-      <div className="grid gap-4 sm:grid-cols-2">
+    <footer className="mt-16">
+      <nav aria-label="Previous and next page" className="grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2">
         {prev ? (
-          <Link href={docHref(prev.slug)} className="group rounded-lg border p-4 transition-colors hover:bg-muted">
-            <span className="flex items-center gap-1 text-xs text-muted-foreground">
-              <ArrowLeftIcon className="size-3" /> Previous
+          <Link href={docHref(prev.slug)} className={cell}>
+            <span className="flex items-center gap-1.5 text-sm text-muted-foreground">
+              <ArrowLeftIcon aria-hidden="true" className="size-3.5" /> {docPlace(prev.slug)?.group.title}
             </span>
-            <span className="mt-1 block font-medium group-hover:text-primary">{prev.title}</span>
+            <span className="mt-1 font-medium">{prev.title}</span>
           </Link>
         ) : (
-          <span />
+          <span className="bg-card max-sm:hidden" />
         )}
         {next ? (
-          <Link href={docHref(next.slug)} className="group rounded-xl border p-4 text-right transition-colors hover:border-primary/40">
-            <span className="flex items-center justify-end gap-1 text-xs text-muted-foreground">
-              Next <ArrowRightIcon className="size-3" />
+          <Link href={docHref(next.slug)} className={`${cell} sm:items-end sm:text-right`}>
+            <span className="flex items-center gap-1.5 text-sm text-muted-foreground">
+              {docPlace(next.slug)?.group.title} <ArrowRightIcon aria-hidden="true" className="size-3.5" />
             </span>
-            <span className="mt-1 block font-medium group-hover:text-primary">{next.title}</span>
+            <span className="mt-1 font-medium">{next.title}</span>
           </Link>
-        ) : null}
-      </div>
-      <a
-        href={siteConfig.links.issues}
-        target="_blank"
-        rel="noreferrer"
-        className="mt-6 inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground"
-      >
-        <PencilIcon className="size-3.5" /> Something unclear? Open an issue
-      </a>
+        ) : (
+          <span className="bg-card max-sm:hidden" />
+        )}
+      </nav>
+      <p className="mt-6 text-sm text-muted-foreground">
+        Something wrong or unclear on this page?{" "}
+        <a href={issue} target="_blank" rel="noreferrer" className="text-foreground underline decoration-border underline-offset-4 hover:decoration-primary">
+          Tell us on GitHub
+        </a>
+        , or ask in{" "}
+        <a href={siteConfig.links.discussions} target="_blank" rel="noreferrer" className="text-foreground underline decoration-border underline-offset-4 hover:decoration-primary">
+          Discussions
+        </a>
+        .
+      </p>
     </footer>
   );
 }

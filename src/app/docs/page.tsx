@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { DocView } from "@/components/docs/doc-view";
+import { DocsHome } from "@/components/docs/docs-home";
 
 export const metadata: Metadata = {
   title: "Documentation",
-  description: "Install Zelyq, connect a model, build your first app and run it for your team.",
+  description: "Learn how to build apps with Zelyq, keep their secrets safe, ship them to your own machines and host Zelyq yourself.",
   // Docs exist only in English, so each page has one address and no translations to list.
   alternates: { canonical: "/docs" },
 };
 
-export default function DocsHome() {
-  return <DocView slug="" />;
+export default function Page() {
+  return <DocsHome />;
 }

@@ -1,5 +1,6 @@
 import { BotIcon } from "lucide-react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
 import { IntegrationsBrowser } from "@/components/integrations-browser";
 import { PageHero } from "@/components/page-hero";
@@ -45,9 +46,7 @@ export default async function IntegrationsPage({ params }: PageProps<"/[lang]/in
           <a href={siteConfig.links.signUp}>{t("Start building")}</a>
         </Button>
         <Button asChild size="lg" variant="outline">
-          <a href="https://github.com/CrowPus/Zelyq/blob/main/docs/connectors.md" target="_blank" rel="noreferrer">
-            {t("How connections work")}
-          </a>
+          <Link href="/docs/integrations">{t("How connections work")}</Link>
         </Button>
       </PageHero>
 
@@ -67,7 +66,7 @@ export default async function IntegrationsPage({ params }: PageProps<"/[lang]/in
       <Section
         id="agents"
         label={t("Bring your own agent")}
-        link={{ href: "https://github.com/CrowPus/Zelyq/blob/main/docs/agents.md", text: t("Agents docs") }}
+        link={{ href: "/docs/agents", text: t("Agents docs") }}
       >
         <SectionIntro
           title={t("Your AI tool, working inside Zelyq.")}
