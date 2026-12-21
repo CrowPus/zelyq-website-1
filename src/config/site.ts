@@ -8,7 +8,7 @@ export const siteConfig = {
   description:
     "Zelyq is the open-source, self-hosted developer platform: an AI agent builds your app in real files, then Vault, Pipelines and Deployments secure and ship it on your own machines. Bring your own model. No telemetry.",
   /** Where the site is served. Set NEXT_PUBLIC_SITE_URL when it has its own address. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/+$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://zelyq.dev").replace(/\/+$/, ""),
   locale: "en_US",
   links: {
     github: "https://github.com/CrowPus/Zelyq",
