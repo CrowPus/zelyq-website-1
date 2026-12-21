@@ -51,7 +51,7 @@ describe("faqHref", () => {
   it("sends old-site links to their new places", () => {
     expect(faqHref("/self-host", "fr")).toBe("/docs/self-hosting");
     expect(faqHref("/license", "de")).toBe("/de/community#license");
-    expect(faqHref("/product/vault", "en")).toBe("/features/vault");
+    expect(faqHref("/product/vault", "en")).toBe("/en/features/vault");
     expect(faqHref("/legal/withdrawal", "de")).toBe("https://accounts.zelyq.dev/legal/withdrawal?lang=de");
   });
   it("keeps outside links and drops links back to pricing or unknown pages", () => {

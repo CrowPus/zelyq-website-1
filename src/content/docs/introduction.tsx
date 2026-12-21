@@ -16,12 +16,12 @@ export function IntroductionDoc() {
       <RefTable
         head={["Part", "What it does"]}
         rows={[
-          [<Link key="a" href="/features/apps" className="font-medium text-primary">Apps</Link>, "An agent plans, writes files, runs commands and starts a live preview."],
-          [<Link key="v" href="/features/vault" className="font-medium text-primary">Vault</Link>, <>Encrypted secrets that apps and pipelines use as <C>vault://NAME</C>.</>],
-          [<Link key="p" href="/features/pipelines" className="font-medium text-primary">Pipelines</Link>, "YAML pipelines on the Zelyq server or on your own Linux, macOS and Windows machines."],
-          [<Link key="d" href="/features/deployments" className="font-medium text-primary">Deployments</Link>, "Per-environment deploys with approvals and automatic rollback."],
-          [<Link key="s" href="/features/studio" className="font-medium text-primary">Studio</Link>, "Image and video generation on your own provider keys."],
-          [<Link key="t" href="/features/teams" className="font-medium text-primary">Teams</Link>, "Roles (viewer, editor, admin, owner) and an activity log."],
+          [<Link key="a" href="/en/features/apps" className="font-medium text-primary">Apps</Link>, "An agent plans, writes files, runs commands and starts a live preview."],
+          [<Link key="v" href="/en/features/vault" className="font-medium text-primary">Vault</Link>, <>Encrypted secrets that apps and pipelines use as <C>vault://NAME</C>.</>],
+          [<Link key="p" href="/en/features/pipelines" className="font-medium text-primary">Pipelines</Link>, "YAML pipelines on the Zelyq server or on your own Linux, macOS and Windows machines."],
+          [<Link key="d" href="/en/features/deployments" className="font-medium text-primary">Deployments</Link>, "Per-environment deploys with approvals and automatic rollback."],
+          [<Link key="s" href="/en/features/studio" className="font-medium text-primary">Studio</Link>, "Image and video generation on your own provider keys."],
+          [<Link key="t" href="/en/features/teams" className="font-medium text-primary">Teams</Link>, "Roles (viewer, editor, admin, owner) and an activity log."],
         ]}
       />
 

@@ -15,12 +15,8 @@ if (!fs.existsSync(app)) {
   process.exit(1);
 }
 
-// Each prerendered page, at the address visitors use: English has no /en in front.
-const urlOf = (file) => {
-  const u = "/" + file.replace(/\.html$/, "");
-  if (u === "/en") return "/";
-  return u.startsWith("/en/") ? u.slice(3) : u;
-};
+// Each prerendered page at its address: every language under its prefix ("/en/pricing"), docs at /docs.
+const urlOf = (file) => "/" + file.replace(/\.html$/, "");
 const files = fs
   .globSync("**/*.html", { cwd: app })
   .filter((f) => !path.basename(f).startsWith("_")) // _not-found, _global-error: checked below
@@ -28,8 +24,8 @@ const files = fs
 const pages = new Map(files.map((f) => [urlOf(f), f]));
 // Files made by route handlers at build time: sitemap.xml, robots.txt, icons, social pictures.
 const generated = new Set(fs.globSync("**/*.body", { cwd: app }).map((f) => "/" + f.replace(/\.body$/, "")));
-// Answered by the server while it runs, not by a built file.
-const served = /^\/(api\/health|healthz|_next\/image)$/;
+// Answered by the server while it runs, not by a built file. "/" sends visitors to their language.
+const served = /^\/$|^\/(api\/health|healthz|_next\/image|plans-source|faq-source)$|^\/legal-source\/[a-z-]+$/;
 
 const exists = (raw) => {
   const url = decodeURIComponent(raw).replace(/(.)\/$/, "$1");
@@ -54,20 +50,23 @@ for (const [url, file] of pages) {
     "tells search engines to stay away",
   );
   for (const [, link] of html.matchAll(/(?:href|src)="(\/(?!\/)[^"#?]*)/g)) {
-    if (link === "/en" || link.startsWith("/en/")) problems.push(`${url}: links to ${link}, which only redirects`);
-    else if (!exists(link)) problems.push(`${url}: ${link} is not there`);
+    if (!exists(link)) problems.push(`${url}: ${link} is not there`);
   }
 }
 
 // Every language has the same pages; the docs are English only and counted apart.
-const langOf = (url) => OTHER.find((l) => url === `/${l}` || url.startsWith(`/${l}/`)) ?? "en";
+const langOf = (url) => ["en", ...OTHER].find((l) => url === `/${l}` || url.startsWith(`/${l}/`));
 const marketing = [...pages.keys()].filter((u) => u !== "/docs" && !u.startsWith("/docs/"));
 const langs = Object.fromEntries(["en", ...OTHER].map((l) => [l, 0]));
-for (const url of marketing) langs[langOf(url)]++;
+for (const url of marketing) {
+  const lang = langOf(url);
+  if (lang) langs[lang]++;
+  else problems.push(`${url}: a page outside every language`);
+}
 if (!marketing.length || Object.values(langs).some((n) => n !== langs.en)) {
   problems.push(`pages by language differ: ${JSON.stringify(langs)}`);
 }
-for (const url of ["/pricing", "/docs"]) if (!pages.has(url)) problems.push(`${url} was not built`);
+for (const url of ["/en", "/en/pricing", "/docs", "/docs/installation"]) if (!pages.has(url)) problems.push(`${url} was not built`);
 if (!fs.existsSync(path.join(app, "_not-found.html"))) problems.push("the page-not-found page was not built");
 for (const url of ["/sitemap.xml", "/robots.txt"]) if (!generated.has(url)) problems.push(`${url} is not there`);
 

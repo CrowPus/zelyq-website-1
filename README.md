@@ -38,11 +38,16 @@ Zelyq Accounts (`accounts.zelyq.dev/public/plans` and `/public/faq`, in the page
 and rebuilds with fresh ones at most once an hour (`src/lib/plans.ts`). Change a price in
 Accounts and the site follows. If Accounts can't be reached, the page says so and shows no prices.
 
+The raw data is also served as the old site did, for the deploy checks and anyone who wants it:
+`/plans-source`, `/faq-source` and `/legal-source/<text>` (e.g. `imprint`), each `?lang=de` etc.
+
 ## Languages
 
 The marketing pages (home, features, integrations, pricing, changelog, roadmap, community) exist in
 English, Français, Deutsch, Español, Português (Brasil), 简体中文, हिन्दी, Italiano and 日本語.
-English is served at `/`, the others at `/fr`, `/de`, … The docs are English only.
+Every language has its own prefix: `/en`, `/fr`, `/de`, … `/` sends visitors to the language their
+browser asks for (English otherwise), and an address without a language (`/pricing`) goes to its
+English page. The docs are English only, at `/docs`.
 
 The English text is the key: write `t("Some sentence.")` in a page or component, or plain
 English in `src/content/*`. Then:

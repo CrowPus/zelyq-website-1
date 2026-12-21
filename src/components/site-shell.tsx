@@ -52,7 +52,7 @@ export function SiteShell({
 }) {
   return (
     // next-themes sets the class on <html> before React does: the warning that would cause is expected.
-    <html lang={localeInfo[lang].tag} suppressHydrationWarning>
+    <html lang={lang} suppressHydrationWarning>
       <body>
         <ThemeProvider>
           <TooltipProvider>
