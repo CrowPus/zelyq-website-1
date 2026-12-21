@@ -1,0 +1,51 @@
+# Zelyq-website
+
+Built with Zelyq. Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4 and shadcn/ui.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run typecheck  # route types, then TypeScript
+npm test           # unit tests (Vitest)
+npm run build && npm start
+```
+
+The Zelyq preview runs the dev server for you and gives it its port.
+
+- `src/app` — the routes: each `page.tsx` is a page, `route.ts` an API endpoint.
+- `src/components/ui` — the design system's components; `src/app/globals.css` — its tokens.
+- `src/config/site.ts` — the app's name, description and address, used for SEO and sharing.
+- `/api/health` — answers while the app is up.
+
+Copy `.env.example` to `.env.local` for local settings.
+
+## Pricing
+
+No price is in this repository. `/pricing` reads the plans and the pricing questions from
+Zelyq Accounts (`accounts.zelyq.dev/public/plans` and `/public/faq`, in the page's language),
+and rebuilds with fresh ones at most once an hour (`src/lib/plans.ts`). Change a price in
+Accounts and the site follows. If Accounts can't be reached, the page says so and shows no prices.
+
+## Languages
+
+The marketing pages (home, features, integrations, pricing, changelog, roadmap, community) exist in
+English, Français, Deutsch, Español, Português (Brasil), 简体中文, हिन्दी, Italiano and 日本語.
+English is served at `/`, the others at `/fr`, `/de`, … The docs are English only.
+
+The English text is the key: write `t("Some sentence.")` in a page or component, or plain
+English in `src/content/*`. Then:
+
+```bash
+npm run i18n:keys     # collects every string into src/locales/_strings.json
+npm run i18n:sync -- fr de es pt zh hi it ja   # renumbers raw files; new strings become "TODO: …"
+# replace each TODO line in src/locales/raw/<lang>.txt with its translation
+npm run i18n:build -- fr de es pt zh hi it ja   # writes src/locales/<lang>.json
+npm test              # fails if any string is untranslated or a {placeholder} is lost
+```
+
+Product terms (Deployments, Sign in, Vault…) take the app's own wording from
+`src/locales/app-terms.json`. To refresh it, run the build with
+`APP_LOCALES=/path/to/Zelyq/apps/web/src/locales`.
+
+Translations to review: native speakers, please open a pull request against
+`src/locales/raw/<lang>.txt`.
