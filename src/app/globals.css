@@ -344,3 +344,15 @@
   font-family: var(--font-mono);
   font-size: 0.9em;
 }
+
+/* The privacy note's live check: each count ticks in to zero (src/components/privacy.tsx). */
+@keyframes privacy-tick {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

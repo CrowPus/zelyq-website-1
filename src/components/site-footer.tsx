@@ -2,6 +2,7 @@ import type { Route } from "next";
 import Link from "next/link";
 import { GithubIcon } from "@/components/github-icon";
 import { Logo } from "@/components/logo";
+import { PrivacySettingsButton } from "@/components/privacy";
 import { siteConfig } from "@/config/site";
 import { featureList } from "@/content/features";
 import type { Locale } from "@/i18n/config";
@@ -99,6 +100,7 @@ export function SiteFooter({ lang }: { lang: Locale }) {
         <p>© {new Date().getFullYear()} Zelyq · AGPL-3.0</p>
         <p>{t("“Zelyq” is a trademark of Dee Empire.")}</p>
         <p className="flex flex-wrap gap-x-5 gap-y-1">
+          <PrivacySettingsButton label={t("Privacy settings")} className="transition-colors hover:text-foreground" />
           <a href={cancelHref(lang)} className="transition-colors hover:text-foreground">
             {t("Cancel contracts here")}
           </a>

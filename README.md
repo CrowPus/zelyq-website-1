@@ -50,6 +50,16 @@ the English one, with a note. Changes in the admin appear within an hour. The bu
 can't be read, so a legal page is never published empty. `/impressum`, `/datenschutz`, `/agb`,
 `/imprint`, `/privacy` and `/terms` lead to them.
 
+## Privacy and cookies
+
+As on the old site (`src/lib/consent.ts`, `src/components/privacy.tsx`). Which ad-measuring tools run
+(Google Ads, Meta, LinkedIn, X) is switched on in the admin (Zelyq → Website) and read at
+`/tracking-source`. With none on, the site sets no tracking cookies and shows a one-time
+"No tracking here" note. With any on, it shows a consent card (accept and reject equally easy);
+nothing loads before a yes, and "Privacy settings" in the footer changes or withdraws the choice.
+Stored on the visitor's device: `zelyq.consent` (the choice), `zelyq.privacy-note` (note closed),
+`zelyq.theme` (light/dark) — keep the Cookie policy in the admin in step with this list.
+
 ## Languages
 
 The marketing pages (home, features, integrations, pricing, changelog, roadmap, community) exist in

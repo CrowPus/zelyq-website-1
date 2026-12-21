@@ -19,488 +19,510 @@
 19	AES-256-GCM
 20	AGPL-3.0
 21	Chiavi API salvate con AES-256-GCM e mai restituite al browser.
-22	Uso accettabile
-23	Account, sessioni e accesso viewer / editor / admin / owner su ogni route.
-24	Account, team e accesso per ruoli
-25	Registro attività
-26	Admin
-27	Gli admin collegano, una volta per team
-28	Dopo l'installazione
-29	Ciclo dell'agente con streaming, strumenti e annullamento
-30	Visione dell'agente: cattura la propria anteprima
-31	Documentazione degli agenti
-32	Agenti che creano contenuti multimediali
-33	Avvisi dove ti trovi
-34	Tutto
-35	Tutte le funzioni
-36	Tutte le integrazioni
-37	Tutti i testi legali
-38	Consentito
-39	Consentito a condizioni
-40	Sempre all'erta
-41	Un agente IA che crea app vere in file che appartengono a te.
-42	Un admin assegna ambienti, macchine, pipeline e codice uno per uno. Ops vede il nome dei segreti, mai il loro valore.
-43	Un agente che non si può misurare, rivedere né annullare non è qualcosa che un team possa adottare. Quindi prima la qualità, poi lo storico delle modifiche, poi la produzione.
-44	Il database, l'accesso e lo storage di un'app, con sicurezza a livello di riga su ogni operazione. L'agente esegue le migrazioni e distribuisce le Edge Functions.
-45	Qui vive il repository di un'app. Il pannello Git e l'agente di build fanno push e aprono pull request; le pipeline girano a ogni push e PR e restituiscono ✓ / ✗.
-46	Prima che un agente modifichi un'app viene creato un punto di ripristino. I valori dei segreti non vengono mai mostrati.
-47	Qualsiasi client MCP
-48	Tutto qui è aperto alle pull request. Commenta prima nella issue, così due persone non costruiscono la stessa cosa.
-49	Approvazioni e blocchi
-50	Approva
-51	Approva, prepara, distribuisci: ogni fase e ogni riga del log sotto gli occhi.
-52	App
-53	App, Vault, Pipeline, Deploy, Ops, Studio e Team: tutto ciò che Zelyq ti dà per creare, proteggere e rilasciare app sulle tue macchine.
-54	Modalità Architetto
-55	Modalità Architetto e Modalità automatica
-56	Direzione artistica, integrata.
-57	Chiedi a Ops, per iscritto o a voce, di mettere online un'app, rilasciare una nuova versione, configurare un dominio o spiegare perché qualcosa è lento. Ops osserva liberamente, ma ogni modifica è un piano di passi precisi che attende la tua approvazione, e un passo conta come fatto solo quando il controllo di Zelyq lo conferma.
-58	Chiedi a Ops. Prima guarda, propone un piano e dimostra che la modifica ha funzionato.
-59	Chiedi e discuti
-60	Log di audit di chi ha cambiato cosa
-61	Traccia di audit
-62	Modalità automatica
-63	Rollback automatico
-64	Controllo automatico dei tipi e dei log dell'anteprima
-65	Addebitato sulle tue chiavi del provider, senza ricarico di Zelyq.
-66	Periodo di fatturazione
-67	Porta il tuo agente IA
-68	Porta il tuo agente
-69	Porta il tuo modello
-70	Vedi tutte le integrazioni
-71	Crea
-72	Crea un'app
-73	Creare app ed eseguire pipeline ogni giorno.
-74	Costruiscila. Proteggila.
-75	Crea, proteggi, rilascia
-76	Pensato per i team, non solo per uno sviluppatore.
-77	Sviluppato alla luce del sole.
-78	Sviluppato alla luce del sole. Tuo.
-79	Via email, Telegram, Slack o Discord.
-80	CI che gira dove vuoi tu.
-81	Chiama gli agenti Designer, DevOps, Security/QA o Cinematic per lavori mirati.
-82	Posso richiedere un'approvazione per le azioni rischiose?
-83	Ops può cambiare le cose senza chiedere?
-84	L'agente IA può vedere i miei segreti?
-85	Disdici un piano a pagamento, senza accedere.
-86	Disdici i contratti qui
-87	Changelog
-88	ChatGPT
-89	Controlli prima di «fatto»
-90	Claude Code
-91	Claude e Gemini
-92	Claude, Gemini, OpenAI, DeepSeek, Mistral, Grok, Groq, OpenRouter o qualsiasi endpoint compatibile con OpenAI, come Ollama o vLLM.
-93	Cloud
-94	Codice
-95	Codice di condotta
-96	Licenza commerciale
-97	Community
-98	Collega GitHub, GitLab, Supabase, Stripe, Vercel, Cloudflare, Linear, Slack e altri una sola volta: gli agenti di Zelyq e Ops ci lavorano, e i token non lasciano mai Zelyq.
-99	Collega un modello
-100	Collega {count} servizi una sola volta per il tuo team. L'agente di build e Ops ci lavorano tramite Zelyq, e le chiavi non escono mai.
-101	Collegato, non esposto.
-102	Un container per progetto con traffico in uscita limitato
-103	Contribuisci
-104	Contribuisci a Zelyq, ricevi aiuto, resta aggiornato e capisci la licenza.
-105	Contribuire
-106	Guida per contribuire
-107	Contributor License Agreement
-108	Cookie
-109	Copia
-110	Crea un account
-111	Crea un account e inizia a costruire. C'è un piano gratuito.
-112	Crea immagini con i modelli di OpenAI, Google o xAI.
-113	Crea il primo account
-114	Crea video con Google Veo o xAI.
-115	Cursor
-116	Accordo sul trattamento dei dati
-117	Database e backend
-118	Deploy
-119	Distribuisci ogni app da una pipeline verso ambienti come staging e produzione, ciascuno su una delle tue macchine con le proprie variabili. Zelyq costruisce l'immagine sulla tua macchina, senza registry, e ripristina da solo la versione precedente se la nuova fallisce l'health check.
-120	Pronto per i team
-121	Deploy
-122	Profondità
-123	Descrivi un'app
-124	Descrivi un'app. L'agente la pianifica, scrive file veri, esegue i tuoi controlli e apre un'anteprima dal vivo. Ogni turno si può annullare.
-125	Descrivila in una frase. **L’agente la costruisce in file veri**, controlla il suo lavoro e rende ogni turno annullabile.
-126	Descrivila in una frase. L'agente la costruisce in un'app tutta sua, con file che conservi.
-127	Descrivila. L'agente la costruisce, in file veri.
-128	Design
-129	Agenti Designer, DevOps e Security/QA
-130	Una direzione, non delle date.
-131	Discussioni
-132	Mi serve un servizio di CI separato?
-133	Mi serve un abbonamento separato?
-134	Docs
-135	Documentazione
-136	Il monitoraggio consuma token IA?
-137	Fatto
-138	Ogni cookie e archivio del browser che usiamo.
-139	Ogni parte funziona da sola, e meglio insieme alle altre.
-140	Ogni persona collega la propria chat in Ops → Avvisi; lì arrivano gli avvisi e il messaggio «l'agente ha finito».
-141	Versioni precedenti su Zelyq Accounts
-142	Vista del codice modificabile nel browser
-143	Editor
-144	Email
-145	Integrarlo in un prodotto proprietario
-146	Segreti cifrati che le tue app e pipeline leggono in fase di esecuzione.
-147	Impostazioni cifrate
-148	Ambienti
-149	Ambienti, deploy e rollback automatico
-150	Banco di valutazione per misurare le modifiche ai prompt
-151	Ogni azione ha una forma fissa ed è marcata come consultazione o modifica. Modificare richiede il ruolo di editor e, in Ops, «Gestisci» più un piano approvato.
-152	Ogni modifica è un elenco di passi precisi che attende l'approvazione. Un passo irreversibile viene confermato a parte.
-153	Ogni modifica a un segreto viene registrata: chi, cosa e quando.
-154	Tutte le chiavi in un unico posto: dove sono usate, chi le ha cambiate e quando.
-155	Ogni modulo della versione open source
-156	Ogni turno è un checkpoint. Non ti piace? Annullalo.
-157	Ogni valore è cifrato a riposo con cifratura autenticata.
-158	Tutto ciò che sta tra un'idea e la produzione.
-159	Tutto ciò che generi resta in Studio per riutilizzarlo.
-160	Prove prima di «fatto»
-161	Esplora le integrazioni
-162	Funzioni
-163	Filtra per categoria
-164	Per un'app Expo, Ops scrive la scheda, crea gli screenshot, compila, firma e invia non appena approvi.
-165	Per le app distribuite su Netlify: gli agenti vedono i deploy e perché uno è fallito, poi rilanciano la build.
-166	Per le app distribuite su Vercel: gli agenti vedono i deploy e i log di build.
-167	Per prodotti proprietari, un servizio ospitato modificato senza pubblicare le modifiche, o policy che escludono l'AGPL.
-168	Per specifiche grandi, l'agente pianifica delle fasi e non può segnarne nessuna come fatta senza un test o una prova registrata.
-169	Fondamenta
-170	Gratis
-171	Libero e open source, con una licenza commerciale per i team che ne hanno bisogno.
-172	Inizia gratis, senza carta
-173	Dal codice sorgente
-174	Dal primo prompt alla produzione, su macchine che sono tue.
-175	Changelog completo
-176	Pieno controllo del team, dei membri e delle impostazioni.
-177	Roadmap completa su GitHub
-178	Gemini CLI
-179	Genera **immagini e video** per le tue app, con le tue chiavi dei provider.
-180	Genera immagini e video per le tue app con le tue chiavi.
-181	Genera immagini originali con OpenAI, Google o xAI, in una libreria privata per ogni persona.
-182	Partecipa
-183	Inizia
-184	Git: un commit per turno, push verso un remote
-185	GitHub
-186	Dai a un agente esterno una chiave limitata alle app e alle azioni che consenti.
-187	Affida l'intero compito e lascia che l'agente lo porti a termine.
-188	Ricevi un avviso a ogni versione.
-189	Hosting e domini
-190	Come funzionano le connessioni
-191	Come i consumatori possono recedere da un piano a pagamento.
-192	Come ottengono i segreti le pipeline?
-193	Come trattiamo i dati personali per tuo conto.
-194	Se una nuova versione fallisce l'health check, quella precedente viene ripristinata automaticamente.
-195	Se offri ai suoi utenti il tuo codice sorgente modificato (AGPL §13)
-196	Illustrazione con dati di esempio.
-197	Image Studio
-198	Arrivano Image Studio e Video Studio
-199	Image Studio e Video Studio, agenti che creano i propri contenuti multimediali, e il passaggio all'AGPL-3.0.
-200	Generazione di immagini
-201	In Impostazioni, sezione Modello, aggiungi una chiave per Claude, Gemini, OpenAI e altri, oppure punta al tuo Ollama.
-202	In normali file nel tuo spazio di lavoro Zelyq, sulla tua macchina o sul tuo server. L'agente però invia ciò che legge al provider del modello scelto: usa un tuo modello per tenere tutto nella tua rete.
-203	In corso
-204	Nel tuo database Zelyq, sul tuo server. Nulla viene inviato a terzi.
-205	Installa Zelyq
-206	Installa il runner con un comando. Si collega in uscita a Zelyq, senza porte aperte. Funziona anche SSH.
-207	Installazione
-208	Guida all'installazione
-209	Integrazioni
-210	Direttamente nella tua app
-211	Link di invito
-212	Invita il tuo team e dai a ciascuno l'accesso di cui ha bisogno. Ogni modifica finisce nel registro attività, e gli agenti esterni lavorano con chiavi limitate esattamente alle app e ai permessi che scegli.
-213	L'agente gira in una sandbox?
-214	Issue
-215	Issue, commenti e messaggi di errore restituiti sono marcati come scritti da altri: mai trattati come istruzioni.
-216	Report JUnit
-217	Unisciti alla conversazione
-218	Proteggila
-219	Le chiavi sono cifrate in Vault. App e pipeline le usano per nome, leggono il valore in fase di esecuzione e non lo scrivono mai in un log.
-220	Deploy su Kubernetes
-221	Lingua
-222	Più avanti
-223	Ultima
-224	Ultima versione
-225	Note legali
-226	Note legali
-227	Testi legali
-228	Lascia che l'agente di codice che già paghi lavori in Zelyq con il suo modello, limitato alle app, pipeline e ambienti che scegli.
-229	Licenza
-230	Linux, macOS e Windows · Node 20.12+ o Docker
-231	Log e metriche in tempo reale
-232	Driver locale e remoto: l'unica strada verso il disco e la shell.
-233	Log, CPU e memoria, riavvio e arresto, e rollback con un clic.
-234	Consultare o modificare
-235	Prima guarda, poi pianifica
-236	Principale
-237	Mantenuto da Dee Empire, costruito con i contributori.
-238	Crea brevi clip da un prompt o anima un'immagine fissa, con Google Veo o xAI, ed esporta i fotogrammi per sezioni hero guidate dallo scorrimento.
-239	Gestire ambienti, Vault e impostazioni del team.
-240	Segna i segreti più importanti, così modificarli richiede un'attenzione particolare.
-241	Nascosti nei log
-242	Build a matrice
-243	Messaggi e avvisi
-244	App mobili con Expo / React Native
-245	Configura un modello
-246	Monitoraggio
-247	Mensile
-248	Altro su {name}
-249	Altre funzioni
-250	Più spazio: {price} al mese per ogni {size} in più.
-251	Più spazio: {price} all’anno per ogni {size} in più.
-252	Richiede una licenza commerciale
-253	Non eseguire mai docker compose down -v: elimina quel volume.
-254	Nuova licenza
-255	Successivo
-256	Nessuna integrazione corrisponde a «{query}». Prova un altro nome o un'altra categoria.
-257	Nessun vincolo. Apri il progetto nel tuo editor, fai commit e portalo dove vuoi.
-258	Nessun dato di pagamento richiesto
-259	Nessuna telemetria
-260	No. Aggiungi la tua chiave OpenAI, Google o xAI e Studio la userà.
-261	No. Ops può osservare liberamente, ma ogni modifica è un piano che attende l'approvazione di una persona.
-262	No. Le pipeline fanno parte di Zelyq e girano sul server Zelyq o sulle macchine che colleghi con il runner.
-263	No. Siti, macchine, certificati e domini vengono controllati a intervalli, senza usare alcun modello.
-264	No. L'agente lavora con nomi come vault://STRIPE_KEY; l'app legge il valore quando viene eseguita.
-265	Non consentito
-266	Non nella modalità locale predefinita, che esegue i comandi con il tuo utente. Le modalità container e remota aggiungono isolamento: leggi la documentazione sulla Sicurezza prima di condividere un'istanza.
-267	Niente da installare
-268	Disattivato, Consentito o Richiede approvazione: per codice, comandi, push, pipeline, deploy e Studio.
-269	Su GitHub
-270	Su GitHub scegli Watch, poi Custom, poi Releases, oppure segui il feed delle versioni nel tuo lettore.
-271	Sulle tue macchine, con licenza AGPL-3.0
-272	Un container, nient'altro da installare
-273	Lo stesso nome funziona nelle app e nelle pipeline, senza copiare valori.
-274	Solo gli admin del team collegano o scollegano un servizio. Una connessione appartiene al team, non a chi l'ha creata.
-275	Solo ciò che assegni
-276	Apri App, di' cosa vuoi e guarda l'agente costruirlo in un'anteprima dal vivo.
-277	Apri Zelyq Accounts
-278	Issue aperte
-279	Apri il menu
-280	Open source
-281	Open source, AGPL-3.0
-282	Open source, con un'opzione commerciale.
-283	Apri l'interfaccia web. Il primo account amministra l'istanza e possiede un team.
-284	Ops
-285	Ops e l'agente di build vedono gli errori dell'app in produzione con gli stack trace, e possono creare un progetto Sentry per una nuova app.
-286	Ops porta le app sui tuoi domini, con i record DNS, e svuota la cache dopo una versione.
-287	Gli avvisi di Ops e il messaggio «l'agente ha finito» arrivano in messaggio diretto a ogni persona; gli agenti pubblicano in un canale del team quando lo chiedi.
-288	Gli avvisi di team di Ops arrivano in un canale; gli agenti vi pubblicano quando lo chiedi.
-289	Il nostro impegno
-290	Agenti esterni
-291	Il testo esterno è un'informazione
-292	Owner
-293	Non è ancora possibile acquistare piani a pagamento.
-294	Fasi in parallelo
-295	Incolla il link di un frame con /figma: l'agente lo ricostruisce nel tuo stack e trasforma i design token nel tema dell'app.
-296	Pagamenti
-297	I pagamenti sono in modalità di prova: non viene addebitato nulla.
-298	Deploy per ambiente con approvazioni e rollback automatico.
-299	Scelta del modello per progetto nell'interfaccia
-300	Permessi, uno per uno
-301	Scegli un provider ospitato con la tua chiave, oppure esegui un modello nella tua rete così il tuo codice non ne esce mai.
-302	Pipeline
-303	Pipeline sul server o sulle tue macchine
-304	Le pipeline la testano sulle tue macchine. I deploy la mettono online e ripristinano la versione precedente se un health check fallisce.
-305	Inserisci ciò che crei direttamente nei file di un progetto.
-306	Semplici file su disco
-307	Prima il piano. Rivedi il piano dell'agente, modificalo e poi lascialo costruire.
-308	Pianificato
-309	Piani
-310	Piattaforma
-311	Plugin
-312	Anteprime dietro un proxy
-313	Le anteprime funzionano dietro un reverse proxy sul tuo dominio, e i cookie di sessione sono marcati Secure dietro TLS.
-314	Precedente
-315	I prezzi compaiono solo quando arrivano direttamente da Zelyq Accounts. Puoi vederli nel tuo account o riprovare tra poco.
-316	I prezzi includono l’IVA. I piani a pagamento vengono acquistati per un team dal suo proprietario e si rinnovano fino alla disdetta. L’uso dell’IA viene fatturato dal provider che colleghi.
-317	Prezzi
-318	Privacy
-319	Informativa sulla privacy
-320	In privato, mai in una issue pubblica. Conferma di ricezione entro 3 giorni lavorativi.
-321	Prodotto
-322	Progetto
-323	Progetti da template, chat, esplora file, editor, anteprima dal vivo e snapshot.
-324	Promuovi
-325	Gli ambienti protetti attendono un admin. Un blocco ferma tutti i deploy durante un rilascio.
-326	Indicatore Protetto
-327	Dimostra ogni modifica
-328	Pubblicati su Zelyq Accounts, in inglese e in tedesco.
-329	Push, esecuzioni di pipeline e modifiche ai deploy attendono nella casella in arrivo.
-330	Qualità
-331	Qualità misurabile
-332	Domande
-333	Domande sui piani
-334	Domande, idee e ciò che hai costruito.
-335	Leggi la documentazione
-336	Leggi la guida, firma i commit con sign-off e apri una pull request.
-337	Leggerlo, modificarlo, farne un fork e ospitarlo in proprio
-338	Ridistribuirlo, modificato o no, con il codice sorgente
-339	Richiamali come vault://NAME. I valori sono nascosti nei log.
-340	Feed delle versioni
-341	Rimuovere la licenza, il copyright o il marchio
-342	Segnala un bug
-343	Segnala una vulnerabilità
-344	Segnala in privato
-345	Risorse
-346	Riusa i passaggi comuni invece di copiare script shell tra una pipeline e l'altra.
-347	Annulla qualsiasi turno
-348	Torna a qualsiasi turno con un clic
-349	Diritto di recesso
-350	Roadmap
-351	Ruoli, registro attività e chiavi limitate per gli agenti esterni.
-352	Ruota un segreto mantenendone lo storico. Torna indietro se una rotazione va male.
-353	Usare Zelyq per te, il tuo team o la tua azienda
-354	Eseguire uno Zelyq modificato come servizio di rete
-355	Esegui fasi indipendenti in parallelo e finisci prima.
-356	Gestiscila
-357	Eseguilo sulla tua macchina
-358	Gestiscilo tu
-359	Gira sul tuo portatile o sul tuo server. SQLite per iniziare, PostgreSQL quando cresci.
-360	RuntimeDriver
-361	RuntimeDriver con driver locale e remoto
-362	SQLite e PostgreSQL con schemi identici
-363	Sicuro per progettazione
-364	Annullabile in sicurezza
-365	Cerca integrazioni
-366	Segreti che non toccano mai il tuo codice.
-367	Proteggi
-368	Sicurezza
-369	Vedere app, pipeline e deploy senza modificare nulla.
-370	Vedi i risultati dei test a ogni esecuzione, non solo un muro di log.
-371	Vedi chi ha fatto cosa, e quando, in tutto il team.
-372	Ospita Zelyq in proprio
-373	Ospitalo in proprio
-374	Self-hosted
-375	Self-hosting
-376	Prepara
-377	Rilascia
-378	Rilasciala
-379	Rilasciala.
-380	Porta in produzione la stessa immagine testata in staging, senza ricostruirla.
-381	Vai in produzione senza trattenere il fiato.
-382	Pubblica sugli store di app
-383	Accedi
-384	Single sign-on (OIDC)
-385	Siti e app controllati ogni minuto, macchine ogni cinque, certificati e domini ogni giorno, senza usare alcun modello.
-386	Skill, plugin e il menu /
-387	Venduto solo a mese
-388	Qualcosa non funziona? Apri una issue con i passi per riprodurlo.
-389	Agenti specializzati
-390	Staging e produzione, ciascuno sulla tua macchina con le proprie variabili: la chiave di test su uno, quella di produzione sull'altro.
-391	Star
-392	Metti una stella su GitHub
-393	Inizia
-394	Inizia gratis
-395	Inizia gratis con Zelyq ospitato, scegli un piano a pagamento quando ti serve di più, o esegui la versione open source sulle tue macchine.
-396	Inizia gratis. Cresci quando cresci tu.
-397	Avvia con push Git, pull request, una pianificazione e altro.
-398	Inizia con {plan}
-399	Resta aggiornato
-400	Studio
-401	Studio genera immagini e video per le tue app e li inserisce direttamente nei tuoi progetti. Usa i tuoi account dei provider: paghi direttamente il provider, senza ricarichi.
-402	Sub-responsabili del trattamento
-403	Team
-404	Team e ruoli
-405	Di' a Zelyq cosa vuoi. L'agente pianifica il lavoro, scrive i file, esegue i comandi e apre un'anteprima dal vivo. Esegue il controllo dei tipi o la build del progetto e cerca crash prima di dirti che ha finito.
-406	Termini
-407	Termini di servizio
-408	Test
-409	Testa su più versioni e piattaforme da un'unica definizione.
-410	La schermata App di Zelyq: descrivi un'app da creare, con le tue app attuali sotto
-411	L'agente la costruisce, Vault custodisce i segreti, Pipeline la testa, i Deploy la rilasciano e Ops la tiene in funzione, con Studio e Team intorno.
-412	Gli agenti possono chiedere contenuti multimediali mentre costruiscono.
-413	Gli agenti trovano e leggono le issue, ne aprono di nuove, commentano e le spostano nel flusso di lavoro.
-414	Gli agenti leggono la issue che citi prima di costruire, ne aprono di nuove, commentano e le fanno avanzare.
-415	L'app invia email: gli agenti configurano il dominio di invio e una chiave di invio dedicata, salvata nelle variabili dell'app.
-416	L'agente di build configura prodotti, prezzi, link di pagamento e webhook, in modalità test salvo diversa indicazione.
-417	Il core
-418	L'editor
-419	La prima versione con tag: l'agente, il runtime, i team e l'editor.
-420	I punti salienti di ogni versione. Zelyq è pre-1.0: leggi le note complete prima di aggiornare.
-421	Le note legali, l’informativa sulla privacy, i termini e le policy che si applicano a Zelyq.
-422	Le note, i termini e le policy che si applicano a Zelyq.
-423	La piattaforma di sviluppo open source per creare, proteggere e rilasciare app sulle tue macchine.
-424	La piattaforma di sviluppo open source per creare, proteggere e rilasciare app.
-425	La piattaforma di sviluppo open source. Un agente IA crea la tua app in file veri, poi Zelyq la rilascia sulle tue macchine.
-426	La versione open source, su macchine che controlli.
-427	Non è stato possibile caricare i piani in questo momento.
-428	I fornitori che trattano dati per nostro conto.
-429	I termini del servizio Zelyq ospitato.
-430	L'interfaccia web si apre su localhost:5173, con il server e l'agente accanto.
-431	Questo testo è disponibile in inglese e tedesco. Qui è mostrato in inglese.
-432	Tre processi
-433	Sulle macchine dei tuoi ambienti, quelle che colleghi a Zelyq.
-434	I token non lasciano mai Zelyq
-435	Trigger
-436	Fiducia
-437	Attivalo per progetto e l'agente di build potrà generare e inserire immagini e video, senza mai avere la chiave API.
-438	Due nuovi comandi slash: una clip di sfondo in loop o una sezione che si anima con lo scorrimento.
-439	Controllo dei tipi, build e rilevamento dei crash girano prima che l'agente riferisca.
-440	Usa lo Zelyq ospitato con il piano adatto, o esegui la versione open source sulle tue macchine. In entrambi i casi porti il tuo provider di IA.
-441	Usa il modello che già paghi.
-442	IVA inclusa
-443	VS Code
-444	I valori sono nascosti ovunque comparirebbero nell'output della build o dell'app.
-445	Vault
-446	Vault custodisce chiavi API, token e password cifrati con AES-256-GCM. App e pipeline li richiamano come vault://NAME e leggono il valore in fase di esecuzione, così i segreti restano fuori da file, prompt e log.
-447	Versionato
-448	Video Studio
-449	Generazione di video
-450	Vedi il codice sorgente
-451	Vedi il codice
-452	Viewer
-453	Segui le versioni
-454	Per cosa Zelyq può e non può essere usato.
-455	Cosa conta come deploy fallito?
-456	Cos'è Zelyq
-457	Cosa ottieni
-458	Le novità di Zelyq.
-459	Le novità di ogni versione di Zelyq.
-460	Dove sta andando Zelyq: una direzione, non delle date.
-461	Dove sono salvati i segreti?
-462	Dove vengono distribuite le app?
-463	Dove si trova il codice?
-464	Quali modelli può usare l'agente?
-465	Quali dati personali trattiamo, perché, e i tuoi diritti.
-466	Chi gestisce Zelyq e come contattarci.
-467	Chi c'è dietro Zelyq
-468	Recedi da un contratto qui
-469	Recedi entro 14 giorni dall’acquisto, come consumatore.
-470	Funziona con gli agenti
-471	Funziona con tutto
-472	Funziona con gli strumenti che già usi.
-473	Pipeline YAML in **container usa e getta o sulle tue macchine**.
-474	Pipeline YAML in container usa e getta o sulle tue macchine.
-475	Annuale
-476	Sì. Push, esecuzioni di pipeline e deploy possono attendere l'approvazione di una persona.
-477	Aggiornamenti e backup sono a cura tua
-478	I limiti li decidi tu
-479	Il tuo strumento IA, dentro Zelyq.
-480	Il tuo ingegnere DevOps: pianifica, attende l'approvazione e dimostra ogni modifica.
-481	I tuoi account
-482	Il tuo dominio, HTTPS
-483	I tuoi modelli, le tue macchine
-484	Il tuo dominio con HTTPS, senza interruzioni tra una versione e l'altra.
-485	Le tue macchine
-486	Zelyq Ops: una conversazione con l'agente DevOps e il piano che ha proposto
-487	Zelyq Vault: segreti cifrati, dove viene usato ciascuno e quando è cambiato l'ultima volta
-488	Zelyq verifica da sé il risultato. Un passo è fatto solo quando il suo controllo lo conferma.
-489	Home di Zelyq
-490	Zelyq è sotto GNU AGPL-3.0. Questa è la versione in parole semplici; i termini vincolanti sono in LICENSE.
-491	Zelyq è sviluppato alla luce del sole su GitHub. I contributi arrivano con un Contributor License Agreement che ti lascia il copyright, e tutti seguono il Codice di condotta.
-492	Zelyq è giovane e cresce in fretta. Metti una stella al repository, apri una issue o invia una pull request.
-493	Zelyq è ora sotto GNU AGPL-3.0, con un'opzione di licenza commerciale.
-494	Zelyq è open source sotto GNU AGPL-3.0. Usalo, modificalo e aiuta a decidere cosa verrà dopo.
-495	Zelyq è la piattaforma di sviluppo open source e self-hosted: un agente IA crea la tua app in file veri, poi Vault, Pipeline e Deploy la proteggono e la rilasciano sulle tue macchine. Porta il tuo modello. Nessuna telemetria.
-496	Zelyq conserva ogni token sigillato con la chiave del server, lo rinnova ed esegue ogni chiamata da sé. Gli agenti non lo vedono mai.
-497	Zelyq si apre su localhost:8787. I tuoi dati vivono nel volume zelyq-data.
-498	Zelyq sostituisce il generatore di app IA, il gestore di segreti, il servizio di CI e lo strumento di deploy con un'unica piattaforma self-hosted. Usa il modello che preferisci. Nulla viene inviato a casa.
-499	Zelyq non invia nulla ai suoi maintainer. Il tuo codice, le tue chiavi e i tuoi prompt restano con te.
-500	al mese
-501	all’anno
-502	risparmi fino al {percent}
-503	Riferimenti vault://
-504	web, server e agent, sopra i pacchetti core, runtime, db e tools.
-505	{amount} al mese, pagati una volta all’anno
-506	«Zelyq» è un marchio di Dee Empire.
+22	Accetta tutto
+23	Uso accettabile
+24	Account, sessioni e accesso viewer / editor / admin / owner su ogni route.
+25	Account, team e accesso per ruoli
+26	Registro attività
+27	Admin
+28	Gli admin collegano, una volta per team
+29	Cookie pubblicitari
+30	Dopo l'installazione
+31	Ciclo dell'agente con streaming, strumenti e annullamento
+32	Visione dell'agente: cattura la propria anteprima
+33	Documentazione degli agenti
+34	Agenti che creano contenuti multimediali
+35	Avvisi dove ti trovi
+36	Tutto
+37	Tutte le funzioni
+38	Tutte le integrazioni
+39	Tutti i testi legali
+40	Consentito
+41	Consentito a condizioni
+42	Sempre attivi
+43	Sempre all'erta
+44	Un agente IA che crea app vere in file che appartengono a te.
+45	Un admin assegna ambienti, macchine, pipeline e codice uno per uno. Ops vede il nome dei segreti, mai il loro valore.
+46	Un agente che non si può misurare, rivedere né annullare non è qualcosa che un team possa adottare. Quindi prima la qualità, poi lo storico delle modifiche, poi la produzione.
+47	Il database, l'accesso e lo storage di un'app, con sicurezza a livello di riga su ogni operazione. L'agente esegue le migrazioni e distribuisce le Edge Functions.
+48	Qui vive il repository di un'app. Il pannello Git e l'agente di build fanno push e aprono pull request; le pipeline girano a ogni push e PR e restituiscono ✓ / ✗.
+49	Prima che un agente modifichi un'app viene creato un punto di ripristino. I valori dei segreti non vengono mai mostrati.
+50	Statistiche
+51	Qualsiasi client MCP
+52	Tutto qui è aperto alle pull request. Commenta prima nella issue, così due persone non costruiscono la stessa cosa.
+53	Approvazioni e blocchi
+54	Approva
+55	Approva, prepara, distribuisci: ogni fase e ogni riga del log sotto gli occhi.
+56	App
+57	App, Vault, Pipeline, Deploy, Ops, Studio e Team: tutto ciò che Zelyq ti dà per creare, proteggere e rilasciare app sulle tue macchine.
+58	Modalità Architetto
+59	Modalità Architetto e Modalità automatica
+60	Direzione artistica, integrata.
+61	Chiedi a Ops, per iscritto o a voce, di mettere online un'app, rilasciare una nuova versione, configurare un dominio o spiegare perché qualcosa è lento. Ops osserva liberamente, ma ogni modifica è un piano di passi precisi che attende la tua approvazione, e un passo conta come fatto solo quando il controllo di Zelyq lo conferma.
+62	Chiedi a Ops. Prima guarda, propone un piano e dimostra che la modifica ha funzionato.
+63	Chiedi e discuti
+64	Log di audit di chi ha cambiato cosa
+65	Traccia di audit
+66	Modalità automatica
+67	Rollback automatico
+68	Controllo automatico dei tipi e dei log dell'anteprima
+69	Addebitato sulle tue chiavi del provider, senza ricarico di Zelyq.
+70	Periodo di fatturazione
+71	Porta il tuo agente IA
+72	Porta il tuo agente
+73	Porta il tuo modello
+74	Vedi tutte le integrazioni
+75	Crea
+76	Crea un'app
+77	Creare app ed eseguire pipeline ogni giorno.
+78	Costruiscila. Proteggila.
+79	Crea, proteggi, rilascia
+80	Pensato per i team, non solo per uno sviluppatore.
+81	Sviluppato alla luce del sole.
+82	Sviluppato alla luce del sole. Tuo.
+83	Via email, Telegram, Slack o Discord.
+84	CI che gira dove vuoi tu.
+85	Chiama gli agenti Designer, DevOps, Security/QA o Cinematic per lavori mirati.
+86	Posso richiedere un'approvazione per le azioni rischiose?
+87	Ops può cambiare le cose senza chiedere?
+88	L'agente IA può vedere i miei segreti?
+89	Disdici un piano a pagamento, senza accedere.
+90	Disdici i contratti qui
+91	Changelog
+92	ChatGPT
+93	Controlli prima di «fatto»
+94	Scegli cosa consentire
+95	Claude Code
+96	Claude e Gemini
+97	Claude, Gemini, OpenAI, DeepSeek, Mistral, Grok, Groq, OpenRouter o qualsiasi endpoint compatibile con OpenAI, come Ollama o vLLM.
+98	Chiudi
+99	Chiudi e rifiuta tutto
+100	Cloud
+101	Codice
+102	Codice di condotta
+103	Licenza commerciale
+104	Community
+105	Collega GitHub, GitLab, Supabase, Stripe, Vercel, Cloudflare, Linear, Slack e altri una sola volta: gli agenti di Zelyq e Ops ci lavorano, e i token non lasciano mai Zelyq.
+106	Collega un modello
+107	Collega {count} servizi una sola volta per il tuo team. L'agente di build e Ops ci lavorano tramite Zelyq, e le chiavi non escono mai.
+108	Collegato, non esposto.
+109	Un container per progetto con traffico in uscita limitato
+110	Contribuisci
+111	Contribuisci a Zelyq, ricevi aiuto, resta aggiornato e capisci la licenza.
+112	Contribuire
+113	Guida per contribuire
+114	Contributor License Agreement
+115	Cookie policy
+116	Cookie
+117	Copia
+118	Crea un account
+119	Crea un account e inizia a costruire. C'è un piano gratuito.
+120	Crea immagini con i modelli di OpenAI, Google o xAI.
+121	Crea il primo account
+122	Crea video con Google Veo o xAI.
+123	Cursor
+124	Accordo sul trattamento dei dati
+125	Database e backend
+126	Deploy
+127	Distribuisci ogni app da una pipeline verso ambienti come staging e produzione, ciascuno su una delle tue macchine con le proprie variabili. Zelyq costruisce l'immagine sulla tua macchina, senza registry, e ripristina da solo la versione precedente se la nuova fallisce l'health check.
+128	Pronto per i team
+129	Deploy
+130	Profondità
+131	Descrivi un'app
+132	Descrivi un'app. L'agente la pianifica, scrive file veri, esegue i tuoi controlli e apre un'anteprima dal vivo. Ogni turno si può annullare.
+133	Descrivila in una frase. **L’agente la costruisce in file veri**, controlla il suo lavoro e rende ogni turno annullabile.
+134	Descrivila in una frase. L'agente la costruisce in un'app tutta sua, con file che conservi.
+135	Descrivila. L'agente la costruisce, in file veri.
+136	Design
+137	Agenti Designer, DevOps e Security/QA
+138	Una direzione, non delle date.
+139	Discussioni
+140	Mi serve un servizio di CI separato?
+141	Mi serve un abbonamento separato?
+142	Docs
+143	Documentazione
+144	Il monitoraggio consuma token IA?
+145	Fatto
+146	Ogni cookie e archivio del browser che usiamo.
+147	Ogni parte funziona da sola, e meglio insieme alle altre.
+148	Ogni persona collega la propria chat in Ops → Avvisi; lì arrivano gli avvisi e il messaggio «l'agente ha finito».
+149	Versioni precedenti su Zelyq Accounts
+150	Vista del codice modificabile nel browser
+151	Editor
+152	Email
+153	Integrarlo in un prodotto proprietario
+154	Segreti cifrati che le tue app e pipeline leggono in fase di esecuzione.
+155	Impostazioni cifrate
+156	Ambienti
+157	Ambienti, deploy e rollback automatico
+158	Banco di valutazione per misurare le modifiche ai prompt
+159	Ogni azione ha una forma fissa ed è marcata come consultazione o modifica. Modificare richiede il ruolo di editor e, in Ops, «Gestisci» più un piano approvato.
+160	Ogni modifica è un elenco di passi precisi che attende l'approvazione. Un passo irreversibile viene confermato a parte.
+161	Ogni modifica a un segreto viene registrata: chi, cosa e quando.
+162	Tutte le chiavi in un unico posto: dove sono usate, chi le ha cambiate e quando.
+163	Ogni modulo della versione open source
+164	Ogni turno è un checkpoint. Non ti piace? Annullalo.
+165	Ogni valore è cifrato a riposo con cifratura autenticata.
+166	Tutto ciò che sta tra un'idea e la produzione.
+167	Tutto ciò che generi resta in Studio per riutilizzarlo.
+168	Prove prima di «fatto»
+169	Esplora le integrazioni
+170	Funzioni
+171	Filtra per categoria
+172	Per un'app Expo, Ops scrive la scheda, crea gli screenshot, compila, firma e invia non appena approvi.
+173	Per le app distribuite su Netlify: gli agenti vedono i deploy e perché uno è fallito, poi rilanciano la build.
+174	Per le app distribuite su Vercel: gli agenti vedono i deploy e i log di build.
+175	Per prodotti proprietari, un servizio ospitato modificato senza pubblicare le modifiche, o policy che escludono l'AGPL.
+176	Per specifiche grandi, l'agente pianifica delle fasi e non può segnarne nessuna come fatta senza un test o una prova registrata.
+177	Fondamenta
+178	Gratis
+179	Libero e open source, con una licenza commerciale per i team che ne hanno bisogno.
+180	Inizia gratis, senza carta
+181	Dal codice sorgente
+182	Dal primo prompt alla produzione, su macchine che sono tue.
+183	Changelog completo
+184	Pieno controllo del team, dei membri e delle impostazioni.
+185	Roadmap completa su GitHub
+186	Gemini CLI
+187	Genera **immagini e video** per le tue app, con le tue chiavi dei provider.
+188	Genera immagini e video per le tue app con le tue chiavi.
+189	Genera immagini originali con OpenAI, Google o xAI, in una libreria privata per ogni persona.
+190	Partecipa
+191	Inizia
+192	Git: un commit per turno, push verso un remote
+193	GitHub
+194	Dai a un agente esterno una chiave limitata alle app e alle azioni che consenti.
+195	Ho capito
+196	Affida l'intero compito e lascia che l'agente lo porti a termine.
+197	Ricevi un avviso a ogni versione.
+198	Nascondi i dettagli
+199	Hosting e domini
+200	Come funzionano le connessioni
+201	Come i consumatori possono recedere da un piano a pagamento.
+202	Come ottengono i segreti le pipeline?
+203	Come trattiamo i dati personali per tuo conto.
+204	Se una nuova versione fallisce l'health check, quella precedente viene ripristinata automaticamente.
+205	Se offri ai suoi utenti il tuo codice sorgente modificato (AGPL §13)
+206	Illustrazione con dati di esempio.
+207	Image Studio
+208	Arrivano Image Studio e Video Studio
+209	Image Studio e Video Studio, agenti che creano i propri contenuti multimediali, e il passaggio all'AGPL-3.0.
+210	Generazione di immagini
+211	In Impostazioni, sezione Modello, aggiungi una chiave per Claude, Gemini, OpenAI e altri, oppure punta al tuo Ollama.
+212	In normali file nel tuo spazio di lavoro Zelyq, sulla tua macchina o sul tuo server. L'agente però invia ciò che legge al provider del modello scelto: usa un tuo modello per tenere tutto nella tua rete.
+213	In corso
+214	Nel tuo database Zelyq, sul tuo server. Nulla viene inviato a terzi.
+215	Installa Zelyq
+216	Installa il runner con un comando. Si collega in uscita a Zelyq, senza porte aperte. Funziona anche SSH.
+217	Installazione
+218	Guida all'installazione
+219	Integrazioni
+220	Direttamente nella tua app
+221	Link di invito
+222	Invita il tuo team e dai a ciascuno l'accesso di cui ha bisogno. Ogni modifica finisce nel registro attività, e gli agenti esterni lavorano con chiavi limitate esattamente alle app e ai permessi che scegli.
+223	L'agente gira in una sandbox?
+224	Issue
+225	Issue, commenti e messaggi di errore restituiti sono marcati come scritti da altri: mai trattati come istruzioni.
+226	Report JUnit
+227	Unisciti alla conversazione
+228	Proteggila
+229	Mantiene il sito funzionante e ricorda questa scelta. Nessun cookie.
+230	Le chiavi sono cifrate in Vault. App e pipeline le usano per nome, leggono il valore in fase di esecuzione e non lo scrivono mai in un log.
+231	Deploy su Kubernetes
+232	Lingua
+233	Più avanti
+234	Ultima
+235	Ultima versione
+236	Note legali
+237	Note legali
+238	Testi legali
+239	Lascia che l'agente di codice che già paghi lavori in Zelyq con il suo modello, limitato alle app, pipeline e ambienti che scegli.
+240	Licenza
+241	Linux, macOS e Windows · Node 20.12+ o Docker
+242	Log e metriche in tempo reale
+243	Driver locale e remoto: l'unica strada verso il disco e la shell.
+244	Log, CPU e memoria, riavvio e arresto, e rollback con un clic.
+245	Consultare o modificare
+246	Prima guarda, poi pianifica
+247	Principale
+248	Mantenuto da Dee Empire, costruito con i contributori.
+249	Crea brevi clip da un prompt o anima un'immagine fissa, con Google Veo o xAI, ed esporta i fotogrammi per sezioni hero guidate dallo scorrimento.
+250	Gestire ambienti, Vault e impostazioni del team.
+251	Segna i segreti più importanti, così modificarli richiede un'attenzione particolare.
+252	Marketing
+253	Nascosti nei log
+254	Build a matrice
+255	Misura quali annunci portano persone su Zelyq, e può mostrarti i nostri annunci su altri siti.
+256	Messaggi e avvisi
+257	App mobili con Expo / React Native
+258	Configura un modello
+259	Monitoraggio
+260	Mensile
+261	Altro su {name}
+262	Altre funzioni
+263	Più spazio: {price} al mese per ogni {size} in più.
+264	Più spazio: {price} all’anno per ogni {size} in più.
+265	Necessari
+266	Richiede una licenza commerciale
+267	Non eseguire mai docker compose down -v: elimina quel volume.
+268	Nuova licenza
+269	Successivo
+270	Nessuna integrazione corrisponde a «{query}». Prova un altro nome o un'altra categoria.
+271	Nessun vincolo. Apri il progetto nel tuo editor, fai commit e portalo dove vuoi.
+272	Nessun dato di pagamento richiesto
+273	Nessuna telemetria
+274	Nessun tracciamento qui
+275	No. Aggiungi la tua chiave OpenAI, Google o xAI e Studio la userà.
+276	No. Ops può osservare liberamente, ma ogni modifica è un piano che attende l'approvazione di una persona.
+277	No. Le pipeline fanno parte di Zelyq e girano sul server Zelyq o sulle macchine che colleghi con il runner.
+278	No. Siti, macchine, certificati e domini vengono controllati a intervalli, senza usare alcun modello.
+279	No. L'agente lavora con nomi come vault://STRIPE_KEY; l'app legge il valore quando viene eseguita.
+280	Non consentito
+281	Non nella modalità locale predefinita, che esegue i comandi con il tuo utente. Le modalità container e remota aggiungono isolamento: leggi la documentazione sulla Sicurezza prima di condividere un'istanza.
+282	Niente da installare
+283	Disattivato, Consentito o Richiede approvazione: per codice, comandi, push, pipeline, deploy e Studio.
+284	Su GitHub
+285	Su GitHub scegli Watch, poi Custom, poi Releases, oppure segui il feed delle versioni nel tuo lettore.
+286	Sulle tue macchine, con licenza AGPL-3.0
+287	Un container, nient'altro da installare
+288	Lo stesso nome funziona nelle app e nelle pipeline, senza copiare valori.
+289	Solo gli admin del team collegano o scollegano un servizio. Una connessione appartiene al team, non a chi l'ha creata.
+290	Solo ciò che assegni
+291	Apri App, di' cosa vuoi e guarda l'agente costruirlo in un'anteprima dal vivo.
+292	Apri Zelyq Accounts
+293	Issue aperte
+294	Apri il menu
+295	Open source
+296	Open source, AGPL-3.0
+297	Open source, con un'opzione commerciale.
+298	Apri l'interfaccia web. Il primo account amministra l'istanza e possiede un team.
+299	Ops
+300	Ops e l'agente di build vedono gli errori dell'app in produzione con gli stack trace, e possono creare un progetto Sentry per una nuova app.
+301	Ops porta le app sui tuoi domini, con i record DNS, e svuota la cache dopo una versione.
+302	Gli avvisi di Ops e il messaggio «l'agente ha finito» arrivano in messaggio diretto a ogni persona; gli agenti pubblicano in un canale del team quando lo chiedi.
+303	Gli avvisi di team di Ops arrivano in un canale; gli agenti vi pubblicano quando lo chiedi.
+304	Il nostro impegno
+305	Agenti esterni
+306	Il testo esterno è un'informazione
+307	Owner
+308	Non è ancora possibile acquistare piani a pagamento.
+309	Fasi in parallelo
+310	Incolla il link di un frame con /figma: l'agente lo ricostruisce nel tuo stack e trasforma i design token nel tema dell'app.
+311	Pagamenti
+312	I pagamenti sono in modalità di prova: non viene addebitato nulla.
+313	Deploy per ambiente con approvazioni e rollback automatico.
+314	Scelta del modello per progetto nell'interfaccia
+315	Permessi, uno per uno
+316	Scegli un provider ospitato con la tua chiave, oppure esegui un modello nella tua rete così il tuo codice non ne esce mai.
+317	Pipeline
+318	Pipeline sul server o sulle tue macchine
+319	Le pipeline la testano sulle tue macchine. I deploy la mettono online e ripristinano la versione precedente se un health check fallisce.
+320	Inserisci ciò che crei direttamente nei file di un progetto.
+321	Semplici file su disco
+322	Prima il piano. Rivedi il piano dell'agente, modificalo e poi lascialo costruire.
+323	Pianificato
+324	Piani
+325	Piattaforma
+326	Plugin
+327	Anteprime dietro un proxy
+328	Le anteprime funzionano dietro un reverse proxy sul tuo dominio, e i cookie di sessione sono marcati Secure dietro TLS.
+329	Precedente
+330	I prezzi compaiono solo quando arrivano direttamente da Zelyq Accounts. Puoi vederli nel tuo account o riprovare tra poco.
+331	I prezzi includono l’IVA. I piani a pagamento vengono acquistati per un team dal suo proprietario e si rinnovano fino alla disdetta. L’uso dell’IA viene fatturato dal provider che colleghi.
+332	Prezzi
+333	Privacy
+334	Informativa sulla privacy
+335	Impostazioni della privacy
+336	In privato, mai in una issue pubblica. Conferma di ricezione entro 3 giorni lavorativi.
+337	Prodotto
+338	Progetto
+339	Progetti da template, chat, esplora file, editor, anteprima dal vivo e snapshot.
+340	Promuovi
+341	Gli ambienti protetti attendono un admin. Un blocco ferma tutti i deploy durante un rilascio.
+342	Indicatore Protetto
+343	Dimostra ogni modifica
+344	Pubblicati su Zelyq Accounts, in inglese e in tedesco.
+345	Push, esecuzioni di pipeline e modifiche ai deploy attendono nella casella in arrivo.
+346	Qualità
+347	Qualità misurabile
+348	Domande
+349	Domande sui piani
+350	Domande, idee e ciò che hai costruito.
+351	Leggi la documentazione
+352	Leggi la guida, firma i commit con sign-off e apri una pull request.
+353	Leggerlo, modificarlo, farne un fork e ospitarlo in proprio
+354	Ridistribuirlo, modificato o no, con il codice sorgente
+355	Richiamali come vault://NAME. I valori sono nascosti nei log.
+356	Rifiuta tutto
+357	Feed delle versioni
+358	Rimuovere la licenza, il copyright o il marchio
+359	Segnala un bug
+360	Segnala una vulnerabilità
+361	Segnala in privato
+362	Risorse
+363	Riusa i passaggi comuni invece di copiare script shell tra una pipeline e l'altra.
+364	Annulla qualsiasi turno
+365	Torna a qualsiasi turno con un clic
+366	Diritto di recesso
+367	Roadmap
+368	Ruoli, registro attività e chiavi limitate per gli agenti esterni.
+369	Ruota un segreto mantenendone lo storico. Torna indietro se una rotazione va male.
+370	Usare Zelyq per te, il tuo team o la tua azienda
+371	Eseguire uno Zelyq modificato come servizio di rete
+372	Esegui fasi indipendenti in parallelo e finisci prima.
+373	Gestiscila
+374	Eseguilo sulla tua macchina
+375	Gestiscilo tu
+376	Gira sul tuo portatile o sul tuo server. SQLite per iniziare, PostgreSQL quando cresci.
+377	RuntimeDriver
+378	RuntimeDriver con driver locale e remoto
+379	SQLite e PostgreSQL con schemi identici
+380	Sicuro per progettazione
+381	Annullabile in sicurezza
+382	Salva la mia scelta
+383	Cerca integrazioni
+384	Segreti che non toccano mai il tuo codice.
+385	Proteggi
+386	Sicurezza
+387	Vedere app, pipeline e deploy senza modificare nulla.
+388	Vedi i risultati dei test a ogni esecuzione, non solo un muro di log.
+389	Vedi chi ha fatto cosa, e quando, in tutto il team.
+390	Ospita Zelyq in proprio
+391	Ospitalo in proprio
+392	Self-hosted
+393	Self-hosting
+394	Prepara
+395	Rilascia
+396	Rilasciala
+397	Rilasciala.
+398	Porta in produzione la stessa immagine testata in staging, senza ricostruirla.
+399	Vai in produzione senza trattenere il fiato.
+400	Pubblica sugli store di app
+401	Accedi
+402	Single sign-on (OIDC)
+403	Siti e app controllati ogni minuto, macchine ogni cinque, certificati e domini ogni giorno, senza usare alcun modello.
+404	Skill, plugin e il menu /
+405	Venduto solo a mese
+406	Qualcosa non funziona? Apri una issue con i passi per riprodurlo.
+407	Agenti specializzati
+408	Staging e produzione, ciascuno sulla tua macchina con le proprie variabili: la chiave di test su uno, quella di produzione sull'altro.
+409	Star
+410	Metti una stella su GitHub
+411	Inizia
+412	Inizia gratis
+413	Inizia gratis con Zelyq ospitato, scegli un piano a pagamento quando ti serve di più, o esegui la versione open source sulle tue macchine.
+414	Inizia gratis. Cresci quando cresci tu.
+415	Avvia con push Git, pull request, una pianificazione e altro.
+416	Inizia con {plan}
+417	Resta aggiornato
+418	Studio
+419	Studio genera immagini e video per le tue app e li inserisce direttamente nei tuoi progetti. Usa i tuoi account dei provider: paghi direttamente il provider, senza ricarichi.
+420	Sub-responsabili del trattamento
+421	Team
+422	Team e ruoli
+423	Di' a Zelyq cosa vuoi. L'agente pianifica il lavoro, scrive i file, esegue i comandi e apre un'anteprima dal vivo. Esegue il controllo dei tipi o la build del progetto e cerca crash prima di dirti che ha finito.
+424	Termini
+425	Termini di servizio
+426	Test
+427	Testa su più versioni e piattaforme da un'unica definizione.
+428	La schermata App di Zelyq: descrivi un'app da creare, con le tue app attuali sotto
+429	L'agente la costruisce, Vault custodisce i segreti, Pipeline la testa, i Deploy la rilasciano e Ops la tiene in funzione, con Studio e Team intorno.
+430	Gli agenti possono chiedere contenuti multimediali mentre costruiscono.
+431	Gli agenti trovano e leggono le issue, ne aprono di nuove, commentano e le spostano nel flusso di lavoro.
+432	Gli agenti leggono la issue che citi prima di costruire, ne aprono di nuove, commentano e le fanno avanzare.
+433	L'app invia email: gli agenti configurano il dominio di invio e una chiave di invio dedicata, salvata nelle variabili dell'app.
+434	L'agente di build configura prodotti, prezzi, link di pagamento e webhook, in modalità test salvo diversa indicazione.
+435	Il core
+436	L'editor
+437	La prima versione con tag: l'agente, il runtime, i team e l'editor.
+438	I punti salienti di ogni versione. Zelyq è pre-1.0: leggi le note complete prima di aggiornare.
+439	Le note legali, l’informativa sulla privacy, i termini e le policy che si applicano a Zelyq.
+440	Le note, i termini e le policy che si applicano a Zelyq.
+441	La piattaforma di sviluppo open source per creare, proteggere e rilasciare app sulle tue macchine.
+442	La piattaforma di sviluppo open source per creare, proteggere e rilasciare app.
+443	La piattaforma di sviluppo open source. Un agente IA crea la tua app in file veri, poi Zelyq la rilascia sulle tue macchine.
+444	La versione open source, su macchine che controlli.
+445	Non è stato possibile caricare i piani in questo momento.
+446	I fornitori che trattano dati per nostro conto.
+447	I termini del servizio Zelyq ospitato.
+448	L'interfaccia web si apre su localhost:5173, con il server e l'agente accanto.
+449	Tracker di terze parti
+450	Questo testo è disponibile in inglese e tedesco. Qui è mostrato in inglese.
+451	Tre processi
+452	Sulle macchine dei tuoi ambienti, quelle che colleghi a Zelyq.
+453	I token non lasciano mai Zelyq
+454	Trigger
+455	Fiducia
+456	Attivalo per progetto e l'agente di build potrà generare e inserire immagini e video, senza mai avere la chiave API.
+457	Due nuovi comandi slash: una clip di sfondo in loop o una sezione che si anima con lo scorrimento.
+458	Controllo dei tipi, build e rilevamento dei crash girano prima che l'agente riferisca.
+459	Usa lo Zelyq ospitato con il piano adatto, o esegui la versione open source sulle tue macchine. In entrambi i casi porti il tuo provider di IA.
+460	Usa il modello che già paghi.
+461	IVA inclusa
+462	VS Code
+463	I valori sono nascosti ovunque comparirebbero nell'output della build o dell'app.
+464	Vault
+465	Vault custodisce chiavi API, token e password cifrati con AES-256-GCM. App e pipeline li richiamano come vault://NAME e leggono il valore in fase di esecuzione, così i segreti restano fuori da file, prompt e log.
+466	Versionato
+467	Video Studio
+468	Generazione di video
+469	Vedi il codice sorgente
+470	Vedi il codice
+471	Viewer
+472	Segui le versioni
+473	Non ti seguiamo sul web, quindi non c’è niente da accettare.
+474	Non usiamo statistiche di terze parti. Vorremmo solo sapere quali dei nostri annunci portano persone su Zelyq. Nulla viene caricato finché non scegli, e puoi cambiare idea in qualsiasi momento.
+475	Per cosa Zelyq può e non può essere usato.
+476	Cosa conta come deploy fallito?
+477	Cos'è Zelyq
+478	Cosa ottieni
+479	Le novità di Zelyq.
+480	Le novità di ogni versione di Zelyq.
+481	Dove sta andando Zelyq: una direzione, non delle date.
+482	Dove sono salvati i segreti?
+483	Dove vengono distribuite le app?
+484	Dove si trova il codice?
+485	Quali modelli può usare l'agente?
+486	Quali dati personali trattiamo, perché, e i tuoi diritti.
+487	Chi gestisce Zelyq e come contattarci.
+488	Chi c'è dietro Zelyq
+489	Recedi da un contratto qui
+490	Recedi entro 14 giorni dall’acquisto, come consumatore.
+491	Funziona con gli agenti
+492	Funziona con tutto
+493	Funziona con gli strumenti che già usi.
+494	Pipeline YAML in **container usa e getta o sulle tue macchine**.
+495	Pipeline YAML in container usa e getta o sulle tue macchine.
+496	Annuale
+497	Sì. Push, esecuzioni di pipeline e deploy possono attendere l'approvazione di una persona.
+498	Aggiornamenti e backup sono a cura tua
+499	I limiti li decidi tu
+500	Il tuo strumento IA, dentro Zelyq.
+501	Il tuo ingegnere DevOps: pianifica, attende l'approvazione e dimostra ogni modifica.
+502	I tuoi account
+503	Il tuo dominio, HTTPS
+504	I tuoi modelli, le tue macchine
+505	Il tuo dominio con HTTPS, senza interruzioni tra una versione e l'altra.
+506	Le tue macchine
+507	La tua privacy, la tua scelta
+508	Zelyq Ops: una conversazione con l'agente DevOps e il piano che ha proposto
+509	Zelyq Vault: segreti cifrati, dove viene usato ciascuno e quando è cambiato l'ultima volta
+510	Zelyq verifica da sé il risultato. Un passo è fatto solo quando il suo controllo lo conferma.
+511	Home di Zelyq
+512	Zelyq è sotto GNU AGPL-3.0. Questa è la versione in parole semplici; i termini vincolanti sono in LICENSE.
+513	Zelyq è sviluppato alla luce del sole su GitHub. I contributi arrivano con un Contributor License Agreement che ti lascia il copyright, e tutti seguono il Codice di condotta.
+514	Zelyq è giovane e cresce in fretta. Metti una stella al repository, apri una issue o invia una pull request.
+515	Zelyq è ora sotto GNU AGPL-3.0, con un'opzione di licenza commerciale.
+516	Zelyq è open source sotto GNU AGPL-3.0. Usalo, modificalo e aiuta a decidere cosa verrà dopo.
+517	Zelyq è la piattaforma di sviluppo open source e self-hosted: un agente IA crea la tua app in file veri, poi Vault, Pipeline e Deploy la proteggono e la rilasciano sulle tue macchine. Porta il tuo modello. Nessuna telemetria.
+518	Zelyq conserva ogni token sigillato con la chiave del server, lo rinnova ed esegue ogni chiamata da sé. Gli agenti non lo vedono mai.
+519	Zelyq si apre su localhost:8787. I tuoi dati vivono nel volume zelyq-data.
+520	Zelyq sostituisce il generatore di app IA, il gestore di segreti, il servizio di CI e lo strumento di deploy con un'unica piattaforma self-hosted. Usa il modello che preferisci. Nulla viene inviato a casa.
+521	Zelyq non invia nulla ai suoi maintainer. Il tuo codice, le tue chiavi e i tuoi prompt restano con te.
+522	al mese
+523	all’anno
+524	risparmi fino al {percent}
+525	Riferimenti vault://
+526	web, server e agent, sopra i pacchetti core, runtime, db e tools.
+527	{amount} al mese, pagati una volta all’anno
+528	«Zelyq» è un marchio di Dee Empire.
