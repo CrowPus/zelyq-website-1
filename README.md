@@ -12,6 +12,13 @@ npm run build && npm start
 
 The Zelyq preview runs the dev server for you and gives it its port.
 
+The deploy pipeline installs with **pnpm 9.15.0** from `pnpm-lock.yaml` (`pnpm install --frozen-lockfile`).
+After adding or upgrading a package, update that lockfile too, or the pipeline stops at its first check:
+
+```bash
+npx pnpm@9.15.0 install   # rewrites pnpm-lock.yaml
+```
+
 - `src/app` — the routes: each `page.tsx` is a page, `route.ts` an API endpoint.
 - `src/components/ui` — the design system's components; `src/app/globals.css` — its tokens.
 - `src/config/site.ts` — the app's name, description and address, used for SEO and sharing.
