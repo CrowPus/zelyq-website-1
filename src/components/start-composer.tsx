@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowUpIcon } from "lucide-react";
+import { ArrowUpIcon, ChevronRightIcon } from "lucide-react";
+import Link from "next/link";
 import { type FormEvent, type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { BrandMark } from "@/components/brand-mark";
 import { defaultStack, stacks, type StackId } from "@/content/stacks";
@@ -15,7 +16,10 @@ export type ComposerCopy = {
   label: string;
   stack: string;
   send: string;
-  hint: string;
+  /** What happens after sending, in order: account, model, build. */
+  steps: [string, string, string];
+  /** "Your idea and stack wait for you." */
+  carry: string;
   /** Each stack's line, translated, by id. */
   lines: Record<StackId, string>;
   examples: string[];
@@ -125,7 +129,22 @@ export function StartComposer({ lang, copy }: { lang: Locale; copy: ComposerCopy
         <p className="font-mono text-[12px] text-foreground/70" aria-live="polite">
           {current.name} · {copy.lines[current.id]}
         </p>
-        <p>{copy.hint}</p>
+        <ol className="flex flex-col gap-1 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-1.5">
+          {copy.steps.map((step, i) => (
+            <li key={step} className="flex items-center gap-1.5">
+              {i ? <ChevronRightIcon aria-hidden="true" className="hidden size-3 text-muted-foreground/60 sm:block" /> : null}
+              <span className="flex size-4 items-center justify-center rounded-full border font-mono text-[10px] leading-none">{i + 1}</span>
+              {i === 1 ? (
+                <Link href="/docs/models" className="underline decoration-border underline-offset-4 hover:text-foreground">
+                  {step}
+                </Link>
+              ) : (
+                <span>{step}</span>
+              )}
+            </li>
+          ))}
+          <li className="text-muted-foreground/80 sm:ml-2">{copy.carry}</li>
+        </ol>
       </div>
     </form>
   );

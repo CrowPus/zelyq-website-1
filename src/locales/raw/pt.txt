@@ -402,43 +402,43 @@
 402	Hospede você mesmo
 403	Auto-hospedado
 404	Auto-hospedagem
-405	Ao enviar, sua conta gratuita é criada. Sua ideia e sua stack vão junto.
-406	Preparar
-407	Entregar
-408	Entregue
-409	Entregue.
-410	Leve para produção a mesma imagem testada em staging, sem reconstruí-la.
-411	Vá para produção sem prender a respiração.
-412	Publica nas lojas de apps
-413	Entrar
-414	Login único (OIDC)
-415	Sites e apps verificados a cada minuto, máquinas a cada cinco, certificados e domínios todo dia — sem usar nenhum modelo.
-416	Skills, plugins e o menu /
-417	Vendido só por mês
-418	Algo não funciona? Abra uma issue com os passos para reproduzir.
-419	Agentes especializados
-420	Stack
-421	Staging e produção, cada um na sua própria máquina com as próprias variáveis — a chave de teste em um, a de produção no outro.
-422	Star
-423	Dar estrela no GitHub
-424	Começar
-425	Comece grátis
-426	Comece grátis no Zelyq hospedado, escolha um plano pago quando precisar de mais ou rode a versão open source nas suas próprias máquinas.
-427	Comece grátis. Cresça no seu ritmo.
-428	Dispare com pushes de Git, pull requests, um agendamento e mais.
-429	Comece com o {plan}
-430	Fique por dentro
-431	Studio
-432	O Studio gera imagens e vídeos para seus apps e os coloca direto nos seus projetos. Ele usa as suas próprias contas de provedor: você paga o provedor diretamente, sem margem.
-433	Suboperadores
-434	Equipes
-435	Equipes e funções
-436	Diga ao Zelyq o que você quer. O agente planeja o trabalho, escreve os arquivos, roda os comandos e abre uma pré-visualização ao vivo. Ele roda a verificação de tipos ou o build do seu projeto e procura falhas antes de dizer que terminou.
-437	Termos
-438	Termos de serviço
-439	Testar
-440	Teste em várias versões e plataformas a partir de uma única definição.
-441	A tela Apps do Zelyq: descreva um app para criar, com seus apps atuais abaixo
+405	Preparar
+406	Entregar
+407	Entregue
+408	Entregue.
+409	Leve para produção a mesma imagem testada em staging, sem reconstruí-la.
+410	Vá para produção sem prender a respiração.
+411	Publica nas lojas de apps
+412	Entrar
+413	Login único (OIDC)
+414	Sites e apps verificados a cada minuto, máquinas a cada cinco, certificados e domínios todo dia — sem usar nenhum modelo.
+415	Skills, plugins e o menu /
+416	Vendido só por mês
+417	Algo não funciona? Abra uma issue com os passos para reproduzir.
+418	Agentes especializados
+419	Stack
+420	Staging e produção, cada um na sua própria máquina com as próprias variáveis — a chave de teste em um, a de produção no outro.
+421	Star
+422	Dar estrela no GitHub
+423	Começar
+424	Comece grátis
+425	Comece grátis no Zelyq hospedado, escolha um plano pago quando precisar de mais ou rode a versão open source nas suas próprias máquinas.
+426	Comece grátis. Cresça no seu ritmo.
+427	Dispare com pushes de Git, pull requests, um agendamento e mais.
+428	Comece com o {plan}
+429	Fique por dentro
+430	Studio
+431	O Studio gera imagens e vídeos para seus apps e os coloca direto nos seus projetos. Ele usa as suas próprias contas de provedor: você paga o provedor diretamente, sem margem.
+432	Suboperadores
+433	Equipes
+434	Equipes e funções
+435	Diga ao Zelyq o que você quer. O agente planeja o trabalho, escreve os arquivos, roda os comandos e abre uma pré-visualização ao vivo. Ele roda a verificação de tipos ou o build do seu projeto e procura falhas antes de dizer que terminou.
+436	Termos
+437	Termos de serviço
+438	Testar
+439	Teste em várias versões e plataformas a partir de uma única definição.
+440	A tela Apps do Zelyq: descreva um app para criar, com seus apps atuais abaixo
+441	O agente constrói
 442	O agente constrói, o Vault guarda os segredos, o Pipelines testa, as Implantações entregam e o Ops mantém tudo rodando — com Studio e Equipes em volta.
 443	Os agentes podem pedir mídia enquanto constroem.
 444	Os agentes encontram e leem issues, abrem novas, comentam e as movem pelo fluxo de trabalho.
@@ -514,28 +514,29 @@
 514	Seu engenheiro DevOps: planeja, espera aprovação e prova cada mudança.
 515	Suas contas
 516	Seu domínio, HTTPS
-517	Seus modelos, suas máquinas
-518	Seu próprio domínio com HTTPS, sem interrupção entre versões.
-519	Suas próprias máquinas
-520	Sua privacidade, sua escolha
-521	Zelyq Ops: uma conversa com o agente DevOps e o plano que ele propôs
-522	Zelyq Vault: segredos criptografados, onde cada um é usado e quando mudou pela última vez
-523	O próprio Zelyq verifica o resultado. Um passo só está concluído quando sua verificação passa.
-524	Início do Zelyq
-525	O Zelyq está sob a GNU AGPL-3.0. Esta é a versão em linguagem simples; os termos que valem estão em LICENSE.
-526	O Zelyq é desenvolvido abertamente no GitHub. As contribuições chegam sob um Contributor License Agreement que mantém seus direitos autorais com você, e todos seguem o Código de conduta.
-527	O Zelyq é jovem e avança rápido. Dê uma estrela no repositório, abra uma issue ou envie uma pull request.
-528	O Zelyq agora está sob a GNU AGPL-3.0, com uma opção de licença comercial.
-529	O Zelyq é open source sob a GNU AGPL-3.0. Use, altere e ajude a decidir o que vem a seguir.
-530	O Zelyq é a plataforma de desenvolvimento open source e auto-hospedada: um agente de IA cria seu app em arquivos reais, e então Vault, Pipelines e Implantações o protegem e o entregam nas suas próprias máquinas. Traga seu modelo. Sem telemetria.
-531	O Zelyq guarda cada token selado com a chave do servidor, renova-o e faz cada chamada ele mesmo. Os agentes nunca o veem.
-532	O Zelyq abre em localhost:8787. Seus dados ficam no volume zelyq-data.
-533	O Zelyq substitui o gerador de apps com IA, o gerenciador de segredos, o serviço de CI e a ferramenta de implantação por uma única plataforma auto-hospedada. Use o modelo que escolher. Nada é enviado para casa.
-534	O Zelyq não envia nada aos mantenedores. Seu código, suas chaves e seus prompts ficam com você.
-535	por mês
-536	por ano
-537	economize até {percent}
-538	Referências vault://
-539	web, server e agent, sobre os pacotes core, runtime, db e tools.
-540	{amount} por mês, pago uma vez por ano
-541	“Zelyq” é uma marca da Dee Empire.
+517	Sua ideia e sua stack esperam por você.
+518	Seus modelos, suas máquinas
+519	Seu próprio domínio com HTTPS, sem interrupção entre versões.
+520	Suas próprias máquinas
+521	Sua privacidade, sua escolha
+522	Zelyq Ops: uma conversa com o agente DevOps e o plano que ele propôs
+523	Zelyq Vault: segredos criptografados, onde cada um é usado e quando mudou pela última vez
+524	O próprio Zelyq verifica o resultado. Um passo só está concluído quando sua verificação passa.
+525	Início do Zelyq
+526	O Zelyq está sob a GNU AGPL-3.0. Esta é a versão em linguagem simples; os termos que valem estão em LICENSE.
+527	O Zelyq é desenvolvido abertamente no GitHub. As contribuições chegam sob um Contributor License Agreement que mantém seus direitos autorais com você, e todos seguem o Código de conduta.
+528	O Zelyq é jovem e avança rápido. Dê uma estrela no repositório, abra uma issue ou envie uma pull request.
+529	O Zelyq agora está sob a GNU AGPL-3.0, com uma opção de licença comercial.
+530	O Zelyq é open source sob a GNU AGPL-3.0. Use, altere e ajude a decidir o que vem a seguir.
+531	O Zelyq é a plataforma de desenvolvimento open source e auto-hospedada: um agente de IA cria seu app em arquivos reais, e então Vault, Pipelines e Implantações o protegem e o entregam nas suas próprias máquinas. Traga seu modelo. Sem telemetria.
+532	O Zelyq guarda cada token selado com a chave do servidor, renova-o e faz cada chamada ele mesmo. Os agentes nunca o veem.
+533	O Zelyq abre em localhost:8787. Seus dados ficam no volume zelyq-data.
+534	O Zelyq substitui o gerador de apps com IA, o gerenciador de segredos, o serviço de CI e a ferramenta de implantação por uma única plataforma auto-hospedada. Use o modelo que escolher. Nada é enviado para casa.
+535	O Zelyq não envia nada aos mantenedores. Seu código, suas chaves e seus prompts ficam com você.
+536	por mês
+537	por ano
+538	economize até {percent}
+539	Referências vault://
+540	web, server e agent, sobre os pacotes core, runtime, db e tools.
+541	{amount} por mês, pago uma vez por ano
+542	“Zelyq” é uma marca da Dee Empire.

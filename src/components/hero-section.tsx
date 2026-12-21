@@ -55,7 +55,8 @@ export function HeroSection({ lang }: { lang: Locale }) {
               label: t("Describe what you want to build"),
               stack: t("Stack"),
               send: t("Start building"),
-              hint: t("Sending creates your free account. Your idea and stack come with you."),
+              steps: [t("Create an account"), t("Connect a model"), t("The agent builds it")],
+              carry: t("Your idea and stack wait for you."),
               lines: Object.fromEntries(stacks.map((s) => [s.id, t(s.line)])) as Record<StackId, string>,
               examples: startExamples.map((e) => t(e)),
             }}
