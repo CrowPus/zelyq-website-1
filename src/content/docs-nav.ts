@@ -26,7 +26,7 @@ export const docSections: DocSection[] = [
         ],
       },
       { title: "Learn", pages: [p("tutorial", "From an app to production"), p("glossary", "Glossary")] },
-      { title: "Help", pages: [p("troubleshooting", "Troubleshooting"), p("community", "Help and licence")] },
+      { title: "Help", pages: [p("ai-tools", "Docs in your AI tool"), p("troubleshooting", "Troubleshooting"), p("community", "Help and licence")] },
     ],
   },
   {

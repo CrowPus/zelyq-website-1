@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   typedRoutes: true,
   // The image (Dockerfile) runs the self-contained server Next builds into .next/standalone.
   output: "standalone",
+  // The docs MCP server (/mcp) reads the docs pages while it runs: they go into the image with it.
+  outputFileTracingIncludes: { "/mcp": ["./src/content/docs/**/*"] },
   poweredByHeader: false,
   // The preview shows the app as people will see it, without Next's dev badge in a corner.
   devIndicators: false,

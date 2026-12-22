@@ -6,7 +6,14 @@ export const dynamic = "force-static";
 
 /** /llms.txt: the docs' table of contents for AI tools (llmstxt.org), linking each page's Markdown. */
 export function GET() {
-  const lines = [`# ${siteConfig.name}`, "", `> ${siteConfig.description}`, ""];
+  const lines = [
+    `# ${siteConfig.name}`,
+    "",
+    `> ${siteConfig.description}`,
+    "",
+    `The docs can also be searched and read through an MCP server at ${siteConfig.url}/mcp (public, read-only): see ${siteConfig.url}/docs/ai-tools.`,
+    "",
+  ];
   for (const s of docSections) {
     lines.push(`## ${s.title}`, "");
     for (const { slug } of s.groups.flatMap((g) => g.pages)) {

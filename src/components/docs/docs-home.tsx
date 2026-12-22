@@ -92,12 +92,18 @@ export function DocsHome() {
         link="Follow the walk-through"
       />
 
-      <Block title="Using an AI tool?" line="Every page is also plain Markdown, listed in one file. Give this to Claude Code, Cursor or another assistant.">
+      <Block
+        title="Using an AI tool?"
+        line="Connect the docs MCP server, or give your assistant this prompt. Every page is also plain Markdown, listed in one file."
+        href={docHref("ai-tools")}
+        link="Connect your AI tool"
+      >
         <div className="relative rounded-lg border bg-terminal py-4 pr-12 pl-5 font-mono text-[13px] leading-relaxed text-terminal-foreground">
           {agentPrompt}
           <CopyButton text={agentPrompt} label="Copy the prompt" className="absolute top-2.5 right-2" />
         </div>
         <p className="mt-4 text-sm text-muted-foreground">
+          The MCP server is at <code className="font-mono text-foreground">{siteConfig.url}/mcp</code>, and{" "}
           <a href="/llms.txt" className="text-foreground underline decoration-border underline-offset-4 hover:decoration-primary">
             llms.txt
           </a>{" "}

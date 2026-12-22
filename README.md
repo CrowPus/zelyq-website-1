@@ -79,7 +79,8 @@ write `src/content/docs/<name>.md` and give it a place in `src/content/docs-nav.
   (a list of `- [Title](/docs/page) — what it is`) end with `:::`.
 - Link to other pages as `/docs/<name>#<heading>`. `npm test` fails on a link or heading that does not exist.
 
-Each page is also plain Markdown at `/docs/md/<name>.md`, listed in `/llms.txt` for AI tools. The search index
+Each page is also plain Markdown at `/docs/md/<name>.md`, listed in `/llms.txt` for AI tools, and the docs MCP server at `/mcp` (`src/lib/docs/mcp.ts`) lets AI tools search
+and read them. The search index
 (`/docs/search.json`) is made with the build. The facts come from Zelyq's own repository (`docs/`, `.env.example`
 and the code): when Zelyq changes, change the page here too.
 

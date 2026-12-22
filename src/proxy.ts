@@ -8,7 +8,7 @@ import { defaultLocale, isLocale, negotiateLocale } from "@/i18n/config";
  * - The short legal addresses the old site answered (/imprint, /impressum, /privacy, /datenschutz,
  *   /terms, /agb) go to the legal page, the German words in German.
  * - "/de/…", "/ja/…" pass through.
- * Docs, the API, /healthz, the data addresses (/plans-source, /faq-source, /legal-source), files and
+ * Docs, the docs MCP server (/mcp), the API, /healthz, the data addresses (/plans-source, /faq-source, /legal-source), files and
  * Next's own paths never come here (see `matcher`).
  */
 const LEGAL_SHORTCUTS: Record<string, string> = {
@@ -45,6 +45,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   matcher: [
     // Everything except: Next internals, the API, health and data addresses, docs, metadata files and anything with a file extension.
-    "/((?!_next|api|healthz|plans-source|faq-source|legal-source|tracking-source|docs|sitemap\\.xml|robots\\.txt|manifest\\.webmanifest|opengraph-image|icon|apple-icon|favicon\\.ico|.*\\.[\\w]+$).*)",
+    "/((?!_next|api|healthz|plans-source|faq-source|legal-source|tracking-source|docs|mcp|sitemap\\.xml|robots\\.txt|manifest\\.webmanifest|opengraph-image|icon|apple-icon|favicon\\.ico|.*\\.[\\w]+$).*)",
   ],
 };
